@@ -128,9 +128,11 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [scalar](https://github.com/nemonesciat/TensorScript/wiki/Charts#scalar) · Charts
 - [scalarfield](https://github.com/nemonesciat/TensorScript/wiki/Frames#scalarfield) · Frames
 - [sculpt](https://github.com/nemonesciat/TensorScript/wiki/Frames#sculpt) · Frames
+- [seamAt](https://github.com/nemonesciat/TensorScript/wiki/Frames#seamat) · Frames
 - [secondForm](https://github.com/nemonesciat/TensorScript/wiki/Frames#secondform) · Frames
 - [shapeOperator](https://github.com/nemonesciat/TensorScript/wiki/Frames#shapeoperator) · Frames
 - [sharp](https://github.com/nemonesciat/TensorScript/wiki/Charts#sharp) · Charts
+- [sheetAt](https://github.com/nemonesciat/TensorScript/wiki/Frames#sheetat) · Frames
 - [simplify](https://github.com/nemonesciat/TensorScript/wiki/Definitions#simplify) · Definitions
 - [sin](https://github.com/nemonesciat/TensorScript/wiki/Frames#sin) · Frames
 - [source](https://github.com/nemonesciat/TensorScript/wiki/Commands#source) · Commands
@@ -167,4 +169,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.25.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.26.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
