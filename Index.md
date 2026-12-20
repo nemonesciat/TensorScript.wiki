@@ -71,6 +71,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [gramdet](https://github.com/nemonesciat/TensorScript/wiki/Frames#gramdet) · Frames
 - [hessian](https://github.com/nemonesciat/TensorScript/wiki/Charts#hessian) · Charts
 - [hessian](https://github.com/nemonesciat/TensorScript/wiki/Frames#hessian) · Frames
+- [holonomy](https://github.com/nemonesciat/TensorScript/wiki/Frames#holonomy) · Frames
 - [identity](https://github.com/nemonesciat/TensorScript/wiki/Exact#identity) · Exact
 - [import](https://github.com/nemonesciat/TensorScript/wiki/Definitions#import) · Definitions
 - [inner](https://github.com/nemonesciat/TensorScript/wiki/Frames#inner) · Frames
@@ -136,6 +137,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [trace](https://github.com/nemonesciat/TensorScript/wiki/Exact#trace) · Exact
 - [transformConnection](https://github.com/nemonesciat/TensorScript/wiki/Frames#transformconnection) · Frames
 - [transformRiemann](https://github.com/nemonesciat/TensorScript/wiki/Frames#transformriemann) · Frames
+- [transport](https://github.com/nemonesciat/TensorScript/wiki/Frames#transport) · Frames
 - [unframe](https://github.com/nemonesciat/TensorScript/wiki/Frames#unframe) · Frames
 - [unit](https://github.com/nemonesciat/TensorScript/wiki/Frames#unit) · Frames
 - [vector](https://github.com/nemonesciat/TensorScript/wiki/Exact#vector) · Exact
@@ -151,4 +153,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.20.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.21.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)

@@ -8,6 +8,8 @@ TensorScript describes a mathematical calculation as named steps. A step records
 
 [Cross a seam](https://github.com/nemonesciat/TensorScript/wiki/Seams) · Follow a vector, a covector and a mixed tensor between coordinate grids.
 
+[Carry a tensor around a Möbius band](https://github.com/nemonesciat/TensorScript/wiki/Holonomy) · Separate transport along a path from its closing identification.
+
 ## First calculation
 
 A vector carries a displacement. A covector measures it. Can we move the measurement back through a linear transformation and obtain the same reading?
@@ -53,4 +55,4 @@ This reference follows the source revision in the same checkout. The displayed d
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.20.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.21.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
