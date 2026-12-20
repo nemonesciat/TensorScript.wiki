@@ -24,6 +24,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [chart](https://github.com/nemonesciat/TensorScript/wiki/Charts#chart) · Charts
 - [check](https://github.com/nemonesciat/TensorScript/wiki/Commands#check) · Commands
 - [compose](https://github.com/nemonesciat/TensorScript/wiki/Exact#compose) · Exact
+- [compose2](https://github.com/nemonesciat/TensorScript/wiki/Frames#compose2) · Frames
 - [connection](https://github.com/nemonesciat/TensorScript/wiki/Frames#connection) · Frames
 - [contract](https://github.com/nemonesciat/TensorScript/wiki/Frames#contract) · Frames
 - [copy](https://github.com/nemonesciat/TensorScript/wiki/Exact#copy) · Exact
@@ -101,6 +102,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [norm2](https://github.com/nemonesciat/TensorScript/wiki/Frames#norm2) · Frames
 - [ord](https://github.com/nemonesciat/TensorScript/wiki/Exact#ord) · Exact
 - [outer](https://github.com/nemonesciat/TensorScript/wiki/Exact#outer) · Exact
+- [painted](https://github.com/nemonesciat/TensorScript/wiki/Frames#painted) · Frames
 - [pair](https://github.com/nemonesciat/TensorScript/wiki/Exact#pair) · Exact
 - [pair](https://github.com/nemonesciat/TensorScript/wiki/Frames#pair) · Frames
 - [partial](https://github.com/nemonesciat/TensorScript/wiki/Charts#partial) · Charts
@@ -129,6 +131,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [source](https://github.com/nemonesciat/TensorScript/wiki/Commands#source) · Commands
 - [space](https://github.com/nemonesciat/TensorScript/wiki/Exact#space) · Exact
 - [star](https://github.com/nemonesciat/TensorScript/wiki/Charts#star) · Charts
+- [stitch](https://github.com/nemonesciat/TensorScript/wiki/Frames#stitch) · Frames
 - [stokes](https://github.com/nemonesciat/TensorScript/wiki/Charts#stokes) · Charts
 - [structure](https://github.com/nemonesciat/TensorScript/wiki/Definitions#structure) · Definitions
 - [sub](https://github.com/nemonesciat/TensorScript/wiki/Exact#sub) · Exact
@@ -158,4 +161,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.22.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.23.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
