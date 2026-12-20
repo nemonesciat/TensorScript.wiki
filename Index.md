@@ -2,7 +2,7 @@
 
 Choose the section matching your source. Names are case-sensitive. Some entries describe syntax or internal graph concepts. For imported definitions use the complete dotted name.
 
-- [End](https://github.com/nemonesciat/TensorScript/wiki/Definitions#end) · Definitions
+- [End](https://github.com/nemonesciat/TensorScript/wiki/Definitions#end-type) · Definitions
 - [Int](https://github.com/nemonesciat/TensorScript/wiki/Exact#int) · Exact
 - [add](https://github.com/nemonesciat/TensorScript/wiki/Exact#add) · Exact
 - [add](https://github.com/nemonesciat/TensorScript/wiki/Frames#add) · Frames
