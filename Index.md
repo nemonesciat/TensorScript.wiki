@@ -7,6 +7,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [add](https://github.com/nemonesciat/TensorScript/wiki/Exact#add) · Exact
 - [add](https://github.com/nemonesciat/TensorScript/wiki/Frames#add) · Frames
 - [advanceAt](https://github.com/nemonesciat/TensorScript/wiki/Frames#advanceat) · Frames
+- [algebra](https://github.com/nemonesciat/TensorScript/wiki/Commands#algebra) · Commands
 - [algebra.commutator](https://github.com/nemonesciat/TensorScript/wiki/Library-algebra-commutator) · Library
 - [along](https://github.com/nemonesciat/TensorScript/wiki/Frames#along) · Frames
 - [apply](https://github.com/nemonesciat/TensorScript/wiki/Exact#apply) · Exact
@@ -18,6 +19,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [asRow](https://github.com/nemonesciat/TensorScript/wiki/Exact#asrow) · Exact
 - [assert](https://github.com/nemonesciat/TensorScript/wiki/Definitions#assert) · Definitions
 - [assert](https://github.com/nemonesciat/TensorScript/wiki/Charts#assert) · Charts
+- [assume](https://github.com/nemonesciat/TensorScript/wiki/Definitions#assume) · Definitions
 - [bounds](https://github.com/nemonesciat/TensorScript/wiki/Commands#bounds) · Commands
 - [bounds-lean](https://github.com/nemonesciat/TensorScript/wiki/Commands#bounds-lean) · Commands
 - [category.square](https://github.com/nemonesciat/TensorScript/wiki/Library-category-square) · Library
@@ -98,6 +100,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [import-lean](https://github.com/nemonesciat/TensorScript/wiki/Commands#import-lean) · Commands
 - [inner](https://github.com/nemonesciat/TensorScript/wiki/Frames#inner) · Frames
 - [inverse](https://github.com/nemonesciat/TensorScript/wiki/Frames#inverse) · Frames
+- [ir](https://github.com/nemonesciat/TensorScript/wiki/Commands#ir) · Commands
 - [jacobian](https://github.com/nemonesciat/TensorScript/wiki/Charts#jacobian) · Charts
 - [jacobian](https://github.com/nemonesciat/TensorScript/wiki/Frames#jacobian) · Frames
 - [json](https://github.com/nemonesciat/TensorScript/wiki/Commands#json) · Commands
@@ -208,4 +211,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.37.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.38.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)

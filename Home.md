@@ -1,5 +1,7 @@
 # TensorScript · A working mathematical reference
 
+[Mathematical IR and symbolic algebra](https://github.com/nemonesciat/TensorScript/wiki/Algebra)
+
 TensorScript describes a mathematical calculation as named steps. A step records its type, inputs and result. Start with a question you can check by hand. Then change one assumption and inspect what changes.
 
 **[Look up a name](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Browse the library](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Find a worked example](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [Read the design history](https://github.com/nemonesciat/TensorScript/wiki/Provenance)**
@@ -75,4 +77,4 @@ This reference follows the source revision in the same checkout. The displayed d
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.37.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.38.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
