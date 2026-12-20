@@ -4,6 +4,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 - [End](https://github.com/nemonesciat/TensorScript/wiki/Definitions#end-type) · Definitions
 - [Int](https://github.com/nemonesciat/TensorScript/wiki/Exact#int) · Exact
+- [abstract](https://github.com/nemonesciat/TensorScript/wiki/Commands#abstract) · Commands
 - [add](https://github.com/nemonesciat/TensorScript/wiki/Exact#add) · Exact
 - [add](https://github.com/nemonesciat/TensorScript/wiki/Frames#add) · Frames
 - [advanceAt](https://github.com/nemonesciat/TensorScript/wiki/Frames#advanceat) · Frames
@@ -41,6 +42,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [covector](https://github.com/nemonesciat/TensorScript/wiki/Exact#covector) · Exact
 - [crossEdge](https://github.com/nemonesciat/TensorScript/wiki/Frames#crossedge) · Frames
 - [curl](https://github.com/nemonesciat/TensorScript/wiki/Charts#curl) · Charts
+- [cyclic](https://github.com/nemonesciat/TensorScript/wiki/Definitions#cyclic) · Definitions
 - [d](https://github.com/nemonesciat/TensorScript/wiki/Charts#d) · Charts
 - [d](https://github.com/nemonesciat/TensorScript/wiki/Frames#d) · Frames
 - [debug](https://github.com/nemonesciat/TensorScript/wiki/Commands#debug) · Commands
@@ -211,4 +213,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.38.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.39.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
