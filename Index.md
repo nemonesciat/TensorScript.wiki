@@ -6,6 +6,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [Int](https://github.com/nemonesciat/TensorScript/wiki/Exact#int) · Exact
 - [add](https://github.com/nemonesciat/TensorScript/wiki/Exact#add) · Exact
 - [add](https://github.com/nemonesciat/TensorScript/wiki/Frames#add) · Frames
+- [advanceAt](https://github.com/nemonesciat/TensorScript/wiki/Frames#advanceat) · Frames
 - [algebra.commutator](https://github.com/nemonesciat/TensorScript/wiki/Library-algebra-commutator) · Library
 - [along](https://github.com/nemonesciat/TensorScript/wiki/Frames#along) · Frames
 - [apply](https://github.com/nemonesciat/TensorScript/wiki/Exact#apply) · Exact
@@ -134,6 +135,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [seamAt](https://github.com/nemonesciat/TensorScript/wiki/Frames#seamat) · Frames
 - [secondForm](https://github.com/nemonesciat/TensorScript/wiki/Frames#secondform) · Frames
 - [shapeOperator](https://github.com/nemonesciat/TensorScript/wiki/Frames#shapeoperator) · Frames
+- [sharedStep](https://github.com/nemonesciat/TensorScript/wiki/Frames#sharedstep) · Frames
 - [sharp](https://github.com/nemonesciat/TensorScript/wiki/Charts#sharp) · Charts
 - [sheetAt](https://github.com/nemonesciat/TensorScript/wiki/Frames#sheetat) · Frames
 - [simplify](https://github.com/nemonesciat/TensorScript/wiki/Definitions#simplify) · Definitions
@@ -173,4 +175,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.29.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.30.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
