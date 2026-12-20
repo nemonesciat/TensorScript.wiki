@@ -4,6 +4,8 @@ TensorScript describes a mathematical calculation as named steps. A step records
 
 **[Look up a name](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Browse the library](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Find a worked example](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [Read the design history](https://github.com/nemonesciat/TensorScript/wiki/Provenance)**
 
+[Build a recurrent laboratory network](https://github.com/nemonesciat/TensorScript/wiki/Live-Labs) · Compare immediate and delayed metric response.
+
 [Explore the soap film](https://github.com/nemonesciat/TensorScript/wiki/Film) · Hold a wire fixed while changing the induced metric, area and local flux.
 
 [Cross a seam](https://github.com/nemonesciat/TensorScript/wiki/Seams) · Follow a vector, a covector and a mixed tensor between coordinate grids.
@@ -69,4 +71,4 @@ This reference follows the source revision in the same checkout. The displayed d
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.34.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.35.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
