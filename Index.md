@@ -24,6 +24,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [category.tensorSquare](https://github.com/nemonesciat/TensorScript/wiki/Library-category-tensorSquare) · Library
 - [chart](https://github.com/nemonesciat/TensorScript/wiki/Charts#chart) · Charts
 - [check](https://github.com/nemonesciat/TensorScript/wiki/Commands#check) · Commands
+- [cloudLab](https://github.com/nemonesciat/TensorScript/wiki/Live-Labs) · Live-Labs
 - [compose](https://github.com/nemonesciat/TensorScript/wiki/Exact#compose) · Exact
 - [compose2](https://github.com/nemonesciat/TensorScript/wiki/Frames#compose2) · Frames
 - [connection](https://github.com/nemonesciat/TensorScript/wiki/Frames#connection) · Frames
@@ -50,10 +51,12 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [exists](https://github.com/nemonesciat/TensorScript/wiki/Definitions#exists) · Definitions
 - [exp](https://github.com/nemonesciat/TensorScript/wiki/Frames#exp) · Frames
 - [expand](https://github.com/nemonesciat/TensorScript/wiki/Definitions#expand) · Definitions
+- [feedbackLab](https://github.com/nemonesciat/TensorScript/wiki/Live-Labs) · Live-Labs
 - [flat](https://github.com/nemonesciat/TensorScript/wiki/Charts#flat) · Charts
 - [flow](https://github.com/nemonesciat/TensorScript/wiki/Commands#flow) · Commands
 - [flow-lean](https://github.com/nemonesciat/TensorScript/wiki/Commands#flow-lean) · Commands
 - [flow-proof](https://github.com/nemonesciat/TensorScript/wiki/Commands#flow-proof) · Commands
+- [flowLab](https://github.com/nemonesciat/TensorScript/wiki/Live-Labs) · Live-Labs
 - [forall](https://github.com/nemonesciat/TensorScript/wiki/Definitions#forall) · Definitions
 - [form1](https://github.com/nemonesciat/TensorScript/wiki/Charts#form1) · Charts
 - [form2](https://github.com/nemonesciat/TensorScript/wiki/Charts#form2) · Charts
@@ -93,7 +96,9 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [laplaceBeltrami](https://github.com/nemonesciat/TensorScript/wiki/Frames#laplacebeltrami) · Frames
 - [laplacian](https://github.com/nemonesciat/TensorScript/wiki/Charts#laplacian) · Charts
 - [lean](https://github.com/nemonesciat/TensorScript/wiki/Commands#lean) · Commands
+- [leftLab](https://github.com/nemonesciat/TensorScript/wiki/Live-Labs) · Live-Labs
 - [library](https://github.com/nemonesciat/TensorScript/wiki/Commands#library) · Commands
+- [live](https://github.com/nemonesciat/TensorScript/wiki/Commands#live) · Commands
 - [logic.swap](https://github.com/nemonesciat/TensorScript/wiki/Library-logic-swap) · Library
 - [loopAngle](https://github.com/nemonesciat/TensorScript/wiki/Frames#loopangle) · Frames
 - [loopK](https://github.com/nemonesciat/TensorScript/wiki/Frames#loopk) · Frames
@@ -128,12 +133,14 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [pullback](https://github.com/nemonesciat/TensorScript/wiki/Frames#pullback) · Frames
 - [raise](https://github.com/nemonesciat/TensorScript/wiki/Frames#raise) · Frames
 - [reframe](https://github.com/nemonesciat/TensorScript/wiki/Frames#reframe) · Frames
+- [reliefLab](https://github.com/nemonesciat/TensorScript/wiki/Live-Labs) · Live-Labs
 - [representation.action](https://github.com/nemonesciat/TensorScript/wiki/Library-representation-action) · Library
 - [representation.exterior](https://github.com/nemonesciat/TensorScript/wiki/Library-representation-exterior) · Library
 - [representation.symmetric](https://github.com/nemonesciat/TensorScript/wiki/Library-representation-symmetric) · Library
 - [resumeAt](https://github.com/nemonesciat/TensorScript/wiki/Frames#resumeat) · Frames
 - [return](https://github.com/nemonesciat/TensorScript/wiki/Definitions#return) · Definitions
 - [riemann](https://github.com/nemonesciat/TensorScript/wiki/Frames#riemann) · Frames
+- [rightLab](https://github.com/nemonesciat/TensorScript/wiki/Live-Labs) · Live-Labs
 - [run](https://github.com/nemonesciat/TensorScript/wiki/Commands#run) · Commands
 - [sample](https://github.com/nemonesciat/TensorScript/wiki/Commands#sample) · Commands
 - [scalar](https://github.com/nemonesciat/TensorScript/wiki/Exact#scalar) · Exact
@@ -184,4 +191,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.33.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.34.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
