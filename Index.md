@@ -27,6 +27,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [compose](https://github.com/nemonesciat/TensorScript/wiki/Exact#compose) · Exact
 - [compose2](https://github.com/nemonesciat/TensorScript/wiki/Frames#compose2) · Frames
 - [connection](https://github.com/nemonesciat/TensorScript/wiki/Frames#connection) · Frames
+- [continueFlow](https://github.com/nemonesciat/TensorScript/wiki/Ricci-Flow) · Ricci-Flow
 - [contract](https://github.com/nemonesciat/TensorScript/wiki/Frames#contract) · Frames
 - [copy](https://github.com/nemonesciat/TensorScript/wiki/Exact#copy) · Exact
 - [cos](https://github.com/nemonesciat/TensorScript/wiki/Frames#cos) · Frames
@@ -51,6 +52,8 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [expand](https://github.com/nemonesciat/TensorScript/wiki/Definitions#expand) · Definitions
 - [flat](https://github.com/nemonesciat/TensorScript/wiki/Charts#flat) · Charts
 - [flow](https://github.com/nemonesciat/TensorScript/wiki/Commands#flow) · Commands
+- [flow-lean](https://github.com/nemonesciat/TensorScript/wiki/Commands#flow-lean) · Commands
+- [flow-proof](https://github.com/nemonesciat/TensorScript/wiki/Commands#flow-proof) · Commands
 - [forall](https://github.com/nemonesciat/TensorScript/wiki/Definitions#forall) · Definitions
 - [form1](https://github.com/nemonesciat/TensorScript/wiki/Charts#form1) · Charts
 - [form2](https://github.com/nemonesciat/TensorScript/wiki/Charts#form2) · Charts
@@ -179,4 +182,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.31.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.32.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
