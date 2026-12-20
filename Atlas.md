@@ -17,6 +17,8 @@ $$
 
 Positive paint increases lengths and negative paint decreases them. This intrinsic metric does not prescribe an embedding. The cubic envelope makes $f$ and its derivatives through order two vanish along each edge. The metric is therefore compatible up to second order across the rigid joins. Try [gaussian](https://github.com/nemonesciat/TensorScript/wiki/Frames#gaussian) or [connection](https://github.com/nemonesciat/TensorScript/wiki/Frames#connection) at the sample.
 
+Alternatively, use a [sculpted graph](https://github.com/nemonesciat/TensorScript/wiki/Sculptor) on any patch. It has the same edge compatibility.
+
 ## Carry a tensor across an edge
 
 1. Start [along](https://github.com/nemonesciat/TensorScript/wiki/Frames#along) at the painted metric sample. Keep every control pair within the square.
@@ -30,4 +32,4 @@ The route uses numerical Levi-Civita transport. Refine the step count to check d
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.23.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.24.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)

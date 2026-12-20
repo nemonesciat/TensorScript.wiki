@@ -72,6 +72,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [grad](https://github.com/nemonesciat/TensorScript/wiki/Frames#grad) · Frames
 - [gram](https://github.com/nemonesciat/TensorScript/wiki/Frames#gram) · Frames
 - [gramdet](https://github.com/nemonesciat/TensorScript/wiki/Frames#gramdet) · Frames
+- [height](https://github.com/nemonesciat/TensorScript/wiki/Frames#height) · Frames
 - [hessian](https://github.com/nemonesciat/TensorScript/wiki/Charts#hessian) · Charts
 - [hessian](https://github.com/nemonesciat/TensorScript/wiki/Frames#hessian) · Frames
 - [holonomy](https://github.com/nemonesciat/TensorScript/wiki/Frames#holonomy) · Frames
@@ -93,6 +94,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [map](https://github.com/nemonesciat/TensorScript/wiki/Exact#map) · Exact
 - [matrix](https://github.com/nemonesciat/TensorScript/wiki/Exact#matrix) · Exact
 - [matrix](https://github.com/nemonesciat/TensorScript/wiki/Charts#matrix) · Charts
+- [meanCurvature](https://github.com/nemonesciat/TensorScript/wiki/Frames#meancurvature) · Frames
 - [measure](https://github.com/nemonesciat/TensorScript/wiki/Bounds#measure) · Bounds
 - [metric](https://github.com/nemonesciat/TensorScript/wiki/Frames#metric) · Frames
 - [metric.flat](https://github.com/nemonesciat/TensorScript/wiki/Library-metric-flat) · Library
@@ -125,6 +127,9 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [scalar](https://github.com/nemonesciat/TensorScript/wiki/Exact#scalar) · Exact
 - [scalar](https://github.com/nemonesciat/TensorScript/wiki/Charts#scalar) · Charts
 - [scalarfield](https://github.com/nemonesciat/TensorScript/wiki/Frames#scalarfield) · Frames
+- [sculpt](https://github.com/nemonesciat/TensorScript/wiki/Frames#sculpt) · Frames
+- [secondForm](https://github.com/nemonesciat/TensorScript/wiki/Frames#secondform) · Frames
+- [shapeOperator](https://github.com/nemonesciat/TensorScript/wiki/Frames#shapeoperator) · Frames
 - [sharp](https://github.com/nemonesciat/TensorScript/wiki/Charts#sharp) · Charts
 - [simplify](https://github.com/nemonesciat/TensorScript/wiki/Definitions#simplify) · Definitions
 - [sin](https://github.com/nemonesciat/TensorScript/wiki/Frames#sin) · Frames
@@ -161,4 +166,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.23.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.24.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
