@@ -30,6 +30,7 @@ Use Node 24 from the repository root. Replace the command and file in `node src/
 | [gram.tsr](https://github.com/nemonesciat/TensorScript/blob/main/examples/gram.tsr) | `geometry` | 10 numerical nodes |
 | [jacobi.tsr](https://github.com/nemonesciat/TensorScript/blob/main/examples/jacobi.tsr) | `run` | pass |
 | [lattice-cost.tsr](https://github.com/nemonesciat/TensorScript/blob/main/examples/lattice-cost.tsr) | `run` | pass, pass, pass, pass |
+| [living-atlas.tsr](https://github.com/nemonesciat/TensorScript/blob/main/examples/living-atlas.tsr) | `geometry` | 10 numerical nodes |
 | [logic.swap.tsr](https://github.com/nemonesciat/TensorScript/blob/main/examples/logic.swap.tsr) | `run` | pass |
 | [memory-angle.tsr](https://github.com/nemonesciat/TensorScript/blob/main/examples/memory-angle.tsr) | `run` | pass, pass, pass |
 | [metric-calculus.tsr](https://github.com/nemonesciat/TensorScript/blob/main/examples/metric-calculus.tsr) | `geometry` | 13 numerical nodes |
@@ -73,4 +74,4 @@ Use Node 24 from the repository root. Replace the command and file in `node src/
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.27.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.28.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
