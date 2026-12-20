@@ -1,0 +1,52 @@
+# TensorScript · A working mathematical reference
+
+TensorScript describes a mathematical calculation as named steps. A step records its type, inputs and result. Start with a question you can check by hand. Then change one assumption and inspect what changes.
+
+**[Look up a name](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Browse the library](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Find a worked example](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [Read the design history](https://github.com/nemonesciat/TensorScript/wiki/Provenance)**
+
+## First calculation
+
+A vector carries a displacement. A covector measures it. Can we move the measurement back through a linear transformation and obtain the same reading?
+
+```text
+space V = 2
+space W = 3
+A : V -> W = matrix(1,2,0,1,-1,3)
+x : V = vector(2,1)
+f : W* = covector(3,-2,1)
+y = apply(A,x)
+g = pull(f,A)
+left = pair(f,y)
+right = pair(g,x)
+assert left = right
+```
+
+In [Tensor Space](https://nemonesciat.github.io/Tensor-Space/), open **Workbench → Labs → TensorScript**, paste the program and run it. Alternatively, use Node 24 in the repository and run `node src/cli.mjs run examples/pullback.tsr`. The file uses the equivalent indexed notation.
+
+The forward route gives y = (4,1,1), then 3·4 − 2·1 + 1·1 = 11. The reverse route gives g = (2,7), then 2·2 + 7·1 = 11. Change the first coordinate of x from 2 to 3. Both readings should become 13. The [theory guide](https://github.com/nemonesciat/TensorScript/wiki/Theory) explains why they always agree.
+
+[Read the notation guide](https://github.com/nemonesciat/TensorScript/wiki/Notation) for Einstein indices, slot order, common diagnostics and differences between evaluators.
+
+## Choose a language section
+
+| What you want to do | Where to start | What the result means |
+| --- | --- | --- |
+| Construct and contract arrays | [Exact algebra](https://github.com/nemonesciat/TensorScript/wiki/Exact) | Integer components in specified bases |
+| Reuse a calculation or prove a map identity | [Definitions and reasoning](https://github.com/nemonesciat/TensorScript/wiki/Definitions) | Typed calls, finite checks or formal cancellation |
+| Differentiate polynomials and integrate forms | [Charts](https://github.com/nemonesciat/TensorScript/wiki/Charts) | Exact coefficient operations and separate numerical quadrature |
+| Compute a connection or curvature | [Frames](https://github.com/nemonesciat/TensorScript/wiki/Frames) | Real-valued samples at a coordinate point |
+| Trace the assumptions of an inequality | [Bounds](https://github.com/nemonesciat/TensorScript/wiki/Bounds) | Conditional consequences in a partial order |
+
+## Work with the implementation
+
+- [Execution and interchange](https://github.com/nemonesciat/TensorScript/wiki/Execution) covers debugging, JSON, Lean, Tensor Space, recurrence and host functions.
+- [Commands](https://github.com/nemonesciat/TensorScript/wiki/Commands) lists each command with an invocation. [Implementation directory](https://github.com/nemonesciat/TensorScript/wiki/Implementation) links exported symbols to source.
+- [Theory](https://github.com/nemonesciat/TensorScript/wiki/Theory) derives four examples. [Provenance](https://github.com/nemonesciat/TensorScript/wiki/Provenance) links the project history, white paper and evidence policy.
+
+This reference follows the source revision in the same checkout. The displayed development version identifies the language package. Tensor Space has its own release numbering.
+
+---
+
+[Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
+
+TensorScript 0.18.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
