@@ -24,6 +24,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [category.tensorSquare](https://github.com/nemonesciat/TensorScript/wiki/Library-category-tensorSquare) · Library
 - [chart](https://github.com/nemonesciat/TensorScript/wiki/Charts#chart) · Charts
 - [check](https://github.com/nemonesciat/TensorScript/wiki/Commands#check) · Commands
+- [checkScan](https://github.com/nemonesciat/TensorScript/wiki/Discovery) · Discovery
 - [cloudLab](https://github.com/nemonesciat/TensorScript/wiki/Live-Labs) · Live-Labs
 - [compare](https://github.com/nemonesciat/TensorScript/wiki/Commands#compare) · Commands
 - [compareMetrics](https://github.com/nemonesciat/TensorScript/wiki/Notebook) · Notebook
@@ -48,6 +49,8 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [derive](https://github.com/nemonesciat/TensorScript/wiki/Commands#derive) · Commands
 - [det](https://github.com/nemonesciat/TensorScript/wiki/Frames#det) · Frames
 - [dim](https://github.com/nemonesciat/TensorScript/wiki/Exact#dim) · Exact
+- [discover](https://github.com/nemonesciat/TensorScript/wiki/Commands#discover) · Commands
+- [discover](https://github.com/nemonesciat/TensorScript/wiki/Discovery) · Discovery
 - [div](https://github.com/nemonesciat/TensorScript/wiki/Charts#div) · Charts
 - [div](https://github.com/nemonesciat/TensorScript/wiki/Frames#div) · Frames
 - [dual.pullback](https://github.com/nemonesciat/TensorScript/wiki/Library-dual-pullback) · Library
@@ -124,11 +127,13 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [neckpinch](https://github.com/nemonesciat/TensorScript/wiki/Ricci-Flow) · Ricci-Flow
 - [newNotebook](https://github.com/nemonesciat/TensorScript/wiki/Notebook) · Notebook
 - [norm2](https://github.com/nemonesciat/TensorScript/wiki/Frames#norm2) · Frames
+- [observe](https://github.com/nemonesciat/TensorScript/wiki/Discovery) · Discovery
 - [ord](https://github.com/nemonesciat/TensorScript/wiki/Exact#ord) · Exact
 - [outer](https://github.com/nemonesciat/TensorScript/wiki/Exact#outer) · Exact
 - [painted](https://github.com/nemonesciat/TensorScript/wiki/Frames#painted) · Frames
 - [pair](https://github.com/nemonesciat/TensorScript/wiki/Exact#pair) · Exact
 - [pair](https://github.com/nemonesciat/TensorScript/wiki/Frames#pair) · Frames
+- [parameterSource](https://github.com/nemonesciat/TensorScript/wiki/Discovery) · Discovery
 - [partial](https://github.com/nemonesciat/TensorScript/wiki/Charts#partial) · Charts
 - [pi](https://github.com/nemonesciat/TensorScript/wiki/Frames#pi) · Frames
 - [polynomial](https://github.com/nemonesciat/TensorScript/wiki/Charts#polynomial) · Charts
@@ -142,6 +147,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [raise](https://github.com/nemonesciat/TensorScript/wiki/Frames#raise) · Frames
 - [raiseLab](https://github.com/nemonesciat/TensorScript/wiki/Live-Labs) · Live-Labs
 - [readNotebook](https://github.com/nemonesciat/TensorScript/wiki/Notebook) · Notebook
+- [refineScan](https://github.com/nemonesciat/TensorScript/wiki/Discovery) · Discovery
 - [reframe](https://github.com/nemonesciat/TensorScript/wiki/Frames#reframe) · Frames
 - [reliefLab](https://github.com/nemonesciat/TensorScript/wiki/Live-Labs) · Live-Labs
 - [representation.action](https://github.com/nemonesciat/TensorScript/wiki/Library-representation-action) · Library
@@ -156,6 +162,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [scalar](https://github.com/nemonesciat/TensorScript/wiki/Exact#scalar) · Exact
 - [scalar](https://github.com/nemonesciat/TensorScript/wiki/Charts#scalar) · Charts
 - [scalarfield](https://github.com/nemonesciat/TensorScript/wiki/Frames#scalarfield) · Frames
+- [scanCsv](https://github.com/nemonesciat/TensorScript/wiki/Discovery) · Discovery
 - [sculpt](https://github.com/nemonesciat/TensorScript/wiki/Frames#sculpt) · Frames
 - [seamAt](https://github.com/nemonesciat/TensorScript/wiki/Frames#seamat) · Frames
 - [secondForm](https://github.com/nemonesciat/TensorScript/wiki/Frames#secondform) · Frames
@@ -201,4 +208,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.36.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.37.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
