@@ -25,6 +25,8 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [chart](https://github.com/nemonesciat/TensorScript/wiki/Charts#chart) · Charts
 - [check](https://github.com/nemonesciat/TensorScript/wiki/Commands#check) · Commands
 - [cloudLab](https://github.com/nemonesciat/TensorScript/wiki/Live-Labs) · Live-Labs
+- [compare](https://github.com/nemonesciat/TensorScript/wiki/Commands#compare) · Commands
+- [compareMetrics](https://github.com/nemonesciat/TensorScript/wiki/Notebook) · Notebook
 - [compose](https://github.com/nemonesciat/TensorScript/wiki/Exact#compose) · Exact
 - [compose2](https://github.com/nemonesciat/TensorScript/wiki/Frames#compose2) · Frames
 - [connection](https://github.com/nemonesciat/TensorScript/wiki/Frames#connection) · Frames
@@ -115,10 +117,12 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [metric.flat](https://github.com/nemonesciat/TensorScript/wiki/Library-metric-flat) · Library
 - [metric.inner](https://github.com/nemonesciat/TensorScript/wiki/Library-metric-inner) · Library
 - [metric.sharp](https://github.com/nemonesciat/TensorScript/wiki/Library-metric-sharp) · Library
+- [metricCsv](https://github.com/nemonesciat/TensorScript/wiki/Notebook) · Notebook
 - [metricLab](https://github.com/nemonesciat/TensorScript/wiki/Live-Labs) · Live-Labs
 - [metricStep](https://github.com/nemonesciat/TensorScript/wiki/Frames#metricstep) · Frames
 - [mul](https://github.com/nemonesciat/TensorScript/wiki/Exact#mul) · Exact
 - [neckpinch](https://github.com/nemonesciat/TensorScript/wiki/Ricci-Flow) · Ricci-Flow
+- [newNotebook](https://github.com/nemonesciat/TensorScript/wiki/Notebook) · Notebook
 - [norm2](https://github.com/nemonesciat/TensorScript/wiki/Frames#norm2) · Frames
 - [ord](https://github.com/nemonesciat/TensorScript/wiki/Exact#ord) · Exact
 - [outer](https://github.com/nemonesciat/TensorScript/wiki/Exact#outer) · Exact
@@ -137,6 +141,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [pullback](https://github.com/nemonesciat/TensorScript/wiki/Frames#pullback) · Frames
 - [raise](https://github.com/nemonesciat/TensorScript/wiki/Frames#raise) · Frames
 - [raiseLab](https://github.com/nemonesciat/TensorScript/wiki/Live-Labs) · Live-Labs
+- [readNotebook](https://github.com/nemonesciat/TensorScript/wiki/Notebook) · Notebook
 - [reframe](https://github.com/nemonesciat/TensorScript/wiki/Frames#reframe) · Frames
 - [reliefLab](https://github.com/nemonesciat/TensorScript/wiki/Live-Labs) · Live-Labs
 - [representation.action](https://github.com/nemonesciat/TensorScript/wiki/Library-representation-action) · Library
@@ -196,4 +201,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.35.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.36.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
