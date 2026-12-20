@@ -121,6 +121,8 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [polynomial](https://github.com/nemonesciat/TensorScript/wiki/Charts#polynomial) · Charts
 - [primePart](https://github.com/nemonesciat/TensorScript/wiki/Exact#primepart) · Exact
 - [project](https://github.com/nemonesciat/TensorScript/wiki/Frames#project) · Frames
+- [proof](https://github.com/nemonesciat/TensorScript/wiki/Commands#proof) · Commands
+- [proof-lean](https://github.com/nemonesciat/TensorScript/wiki/Commands#proof-lean) · Commands
 - [prove](https://github.com/nemonesciat/TensorScript/wiki/Definitions#prove) · Definitions
 - [pull](https://github.com/nemonesciat/TensorScript/wiki/Exact#pull) · Exact
 - [pullback](https://github.com/nemonesciat/TensorScript/wiki/Frames#pullback) · Frames
@@ -182,4 +184,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.32.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.33.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)

@@ -4,7 +4,7 @@ Use Node 24 in a TensorScript checkout. Run npm ci first. Prefix each example be
 
 ## In this chapter
 
-[run](#run) · [check](#check) · [debug](#debug) · [derive](#derive) · [json](#json) · [source](#source) · [library](#library) · [flow-proof](#flow-proof) · [flow-lean](#flow-lean) · [flow](#flow) · [import-lean](#import-lean) · [geometry](#geometry) · [sample](#sample) · [sweep](#sweep) · [workbench](#workbench) · [lean](#lean) · [bounds](#bounds) · [bounds-lean](#bounds-lean)
+[run](#run) · [check](#check) · [debug](#debug) · [derive](#derive) · [json](#json) · [source](#source) · [library](#library) · [proof](#proof) · [proof-lean](#proof-lean) · [flow-proof](#flow-proof) · [flow-lean](#flow-lean) · [flow](#flow) · [import-lean](#import-lean) · [geometry](#geometry) · [sample](#sample) · [sweep](#sweep) · [workbench](#workbench) · [lean](#lean) · [bounds](#bounds) · [bounds-lean](#bounds-lean)
 
 ## run
 
@@ -47,6 +47,18 @@ Read a compatible interchange file and print source. Older exact formats canonic
 `library metric.flat`
 
 Print an importable example with assumptions and a commented definition. Omit the identifier to list the offline library.
+
+## proof
+
+`proof examples/composition.proof`
+
+Trace the selected conclusion and report missing inputs and conditional premises. See [Proof canvas](https://github.com/nemonesciat/TensorScript/wiki/Proof-Canvas).
+
+## proof-lean
+
+`proof-lean examples/swap.proof`
+
+Emit a conditional Lean theorem for a fully wired goal.
 
 ## flow-proof
 
@@ -151,4 +163,4 @@ assert baseline = two
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.32.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.33.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
