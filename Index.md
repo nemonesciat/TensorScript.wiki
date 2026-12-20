@@ -126,6 +126,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [structure](https://github.com/nemonesciat/TensorScript/wiki/Definitions#structure) · Definitions
 - [sub](https://github.com/nemonesciat/TensorScript/wiki/Exact#sub) · Exact
 - [sub](https://github.com/nemonesciat/TensorScript/wiki/Frames#sub) · Frames
+- [surface](https://github.com/nemonesciat/TensorScript/wiki/Charts#surface) · Charts
 - [sweep](https://github.com/nemonesciat/TensorScript/wiki/Commands#sweep) · Commands
 - [symbol](https://github.com/nemonesciat/TensorScript/wiki/Definitions#symbol) · Definitions
 - [tensor](https://github.com/nemonesciat/TensorScript/wiki/Exact#tensor) · Exact
@@ -147,4 +148,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.18.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.19.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
