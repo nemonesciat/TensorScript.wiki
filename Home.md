@@ -1,5 +1,7 @@
 # TensorScript · A working mathematical reference
 
+[Automatic covariant differentiation](https://github.com/nemonesciat/TensorScript/wiki/Connections)
+
 [Abstract indices and the Bianchi identities](https://github.com/nemonesciat/TensorScript/wiki/Bianchi)
 
 [Mathematical IR and symbolic algebra](https://github.com/nemonesciat/TensorScript/wiki/Algebra)
@@ -79,4 +81,4 @@ This reference follows the source revision in the same checkout. The displayed d
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.39.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.40.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)

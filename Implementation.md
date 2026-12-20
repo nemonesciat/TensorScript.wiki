@@ -2,6 +2,10 @@
 
 These are TypeScript exports, including internal helpers. For names accepted in .tsr source, use the [language index](https://github.com/nemonesciat/TensorScript/wiki/Index). Follow a symbol to its declaration. The [execution guide](https://github.com/nemonesciat/TensorScript/wiki/Execution) explains the public workflow.
 
+## abstract-lean.ts
+
+- [`abstractLean(source)`](https://github.com/nemonesciat/TensorScript/blob/main/src/abstract-lean.ts#L5) · function
+
 ## abstract.ts
 
 - [`abstractReason(source)`](https://github.com/nemonesciat/TensorScript/blob/main/src/abstract.ts#L53) · function
@@ -25,6 +29,10 @@ These are TypeScript exports, including internal helpers. For names accepted in 
 - [`pullbackExample`](https://github.com/nemonesciat/TensorScript/blob/main/src/bridge.ts#L15) · value
 - [`workbench(input)`](https://github.com/nemonesciat/TensorScript/blob/main/src/bridge.ts#L41) · function
 - [`functionExample`](https://github.com/nemonesciat/TensorScript/blob/main/src/bridge.ts#L113) · value
+
+## connection-examples.ts
+
+- [`connectionExamples`](https://github.com/nemonesciat/TensorScript/blob/main/src/connection-examples.ts#L1) · value
 
 ## core.ts
 
@@ -276,15 +284,19 @@ These are TypeScript exports, including internal helpers. For names accepted in 
 
 ## language/abstract.ts
 
-- [`Factor`](https://github.com/nemonesciat/TensorScript/blob/main/src/language/abstract.ts#L4) · type
-- [`Rule`](https://github.com/nemonesciat/TensorScript/blob/main/src/language/abstract.ts#L5) · type
-- [`isAbstract(s)`](https://github.com/nemonesciat/TensorScript/blob/main/src/language/abstract.ts#L7) · function
-- [`parseAbstract(source)`](https://github.com/nemonesciat/TensorScript/blob/main/src/language/abstract.ts#L9) · function
+- [`Factor`](https://github.com/nemonesciat/TensorScript/blob/main/src/language/abstract.ts#L5) · type
+- [`Rule`](https://github.com/nemonesciat/TensorScript/blob/main/src/language/abstract.ts#L6) · type
+- [`isAbstract(s)`](https://github.com/nemonesciat/TensorScript/blob/main/src/language/abstract.ts#L8) · function
+- [`parseAbstract(source)`](https://github.com/nemonesciat/TensorScript/blob/main/src/language/abstract.ts#L10) · function
 
 ## language/catalog.ts
 
 - [`Entry`](https://github.com/nemonesciat/TensorScript/blob/main/src/language/catalog.ts#L3) · type
 - [`library`](https://github.com/nemonesciat/TensorScript/blob/main/src/language/catalog.ts#L14) · value
+
+## language/connection.ts
+
+- [`expandConnection(source)`](https://github.com/nemonesciat/TensorScript/blob/main/src/language/connection.ts#L15) · function
 
 ## language/domains.ts
 
@@ -462,4 +474,4 @@ These are TypeScript exports, including internal helpers. For names accepted in 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.39.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.40.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)

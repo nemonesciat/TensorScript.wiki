@@ -5,6 +5,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [End](https://github.com/nemonesciat/TensorScript/wiki/Definitions#end-type) · Definitions
 - [Int](https://github.com/nemonesciat/TensorScript/wiki/Exact#int) · Exact
 - [abstract](https://github.com/nemonesciat/TensorScript/wiki/Commands#abstract) · Commands
+- [abstract-lean](https://github.com/nemonesciat/TensorScript/wiki/Commands#abstract-lean) · Commands
 - [add](https://github.com/nemonesciat/TensorScript/wiki/Exact#add) · Exact
 - [add](https://github.com/nemonesciat/TensorScript/wiki/Frames#add) · Frames
 - [advanceAt](https://github.com/nemonesciat/TensorScript/wiki/Frames#advanceat) · Frames
@@ -29,19 +30,23 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [check](https://github.com/nemonesciat/TensorScript/wiki/Commands#check) · Commands
 - [checkScan](https://github.com/nemonesciat/TensorScript/wiki/Discovery) · Discovery
 - [cloudLab](https://github.com/nemonesciat/TensorScript/wiki/Live-Labs) · Live-Labs
+- [commuting](https://github.com/nemonesciat/TensorScript/wiki/Definitions#commuting) · Definitions
 - [compare](https://github.com/nemonesciat/TensorScript/wiki/Commands#compare) · Commands
 - [compareMetrics](https://github.com/nemonesciat/TensorScript/wiki/Notebook) · Notebook
 - [compose](https://github.com/nemonesciat/TensorScript/wiki/Exact#compose) · Exact
 - [compose2](https://github.com/nemonesciat/TensorScript/wiki/Frames#compose2) · Frames
+- [connection](https://github.com/nemonesciat/TensorScript/wiki/Definitions#connection) · Definitions
 - [connection](https://github.com/nemonesciat/TensorScript/wiki/Frames#connection) · Frames
 - [continueFlow](https://github.com/nemonesciat/TensorScript/wiki/Ricci-Flow) · Ricci-Flow
 - [contract](https://github.com/nemonesciat/TensorScript/wiki/Frames#contract) · Frames
 - [copy](https://github.com/nemonesciat/TensorScript/wiki/Exact#copy) · Exact
 - [cos](https://github.com/nemonesciat/TensorScript/wiki/Frames#cos) · Frames
+- [covariant](https://github.com/nemonesciat/TensorScript/wiki/Definitions#covariant) · Definitions
 - [covariant](https://github.com/nemonesciat/TensorScript/wiki/Frames#covariant) · Frames
 - [covector](https://github.com/nemonesciat/TensorScript/wiki/Exact#covector) · Exact
 - [crossEdge](https://github.com/nemonesciat/TensorScript/wiki/Frames#crossedge) · Frames
 - [curl](https://github.com/nemonesciat/TensorScript/wiki/Charts#curl) · Charts
+- [curvature](https://github.com/nemonesciat/TensorScript/wiki/Definitions#curvature) · Definitions
 - [cyclic](https://github.com/nemonesciat/TensorScript/wiki/Definitions#cyclic) · Definitions
 - [d](https://github.com/nemonesciat/TensorScript/wiki/Charts#d) · Charts
 - [d](https://github.com/nemonesciat/TensorScript/wiki/Frames#d) · Frames
@@ -63,6 +68,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [exists](https://github.com/nemonesciat/TensorScript/wiki/Definitions#exists) · Definitions
 - [exp](https://github.com/nemonesciat/TensorScript/wiki/Frames#exp) · Frames
 - [expand](https://github.com/nemonesciat/TensorScript/wiki/Definitions#expand) · Definitions
+- [exterior](https://github.com/nemonesciat/TensorScript/wiki/Definitions#exterior) · Definitions
 - [feedbackLab](https://github.com/nemonesciat/TensorScript/wiki/Live-Labs) · Live-Labs
 - [flat](https://github.com/nemonesciat/TensorScript/wiki/Charts#flat) · Charts
 - [flow](https://github.com/nemonesciat/TensorScript/wiki/Commands#flow) · Commands
@@ -192,6 +198,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [tangentArea](https://github.com/nemonesciat/TensorScript/wiki/Frames#tangentarea) · Frames
 - [tensor](https://github.com/nemonesciat/TensorScript/wiki/Exact#tensor) · Exact
 - [tensor](https://github.com/nemonesciat/TensorScript/wiki/Frames#tensor) · Frames
+- [torsionFree](https://github.com/nemonesciat/TensorScript/wiki/Definitions#torsionfree) · Definitions
 - [trace](https://github.com/nemonesciat/TensorScript/wiki/Exact#trace) · Exact
 - [transformConnection](https://github.com/nemonesciat/TensorScript/wiki/Frames#transformconnection) · Frames
 - [transformRiemann](https://github.com/nemonesciat/TensorScript/wiki/Frames#transformriemann) · Frames
@@ -213,4 +220,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.39.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.40.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
