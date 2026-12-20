@@ -7,6 +7,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [add](https://github.com/nemonesciat/TensorScript/wiki/Exact#add) · Exact
 - [add](https://github.com/nemonesciat/TensorScript/wiki/Frames#add) · Frames
 - [algebra.commutator](https://github.com/nemonesciat/TensorScript/wiki/Library-algebra-commutator) · Library
+- [along](https://github.com/nemonesciat/TensorScript/wiki/Frames#along) · Frames
 - [apply](https://github.com/nemonesciat/TensorScript/wiki/Exact#apply) · Exact
 - [arithmetic.localPart](https://github.com/nemonesciat/TensorScript/wiki/Library-arithmetic-localPart) · Library
 - [arithmetic.memory](https://github.com/nemonesciat/TensorScript/wiki/Library-arithmetic-memory) · Library
@@ -56,6 +57,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [forms.wedge](https://github.com/nemonesciat/TensorScript/wiki/Library-forms-wedge) · Library
 - [frame](https://github.com/nemonesciat/TensorScript/wiki/Frames#frame) · Frames
 - [gauge.curvature](https://github.com/nemonesciat/TensorScript/wiki/Library-gauge-curvature) · Library
+- [gaussian](https://github.com/nemonesciat/TensorScript/wiki/Frames#gaussian) · Frames
 - [generic](https://github.com/nemonesciat/TensorScript/wiki/Definitions#generic) · Definitions
 - [geometry](https://github.com/nemonesciat/TensorScript/wiki/Commands#geometry) · Commands
 - [geometry.christoffel](https://github.com/nemonesciat/TensorScript/wiki/Library-geometry-christoffel) · Library
@@ -84,6 +86,8 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [lean](https://github.com/nemonesciat/TensorScript/wiki/Commands#lean) · Commands
 - [library](https://github.com/nemonesciat/TensorScript/wiki/Commands#library) · Commands
 - [logic.swap](https://github.com/nemonesciat/TensorScript/wiki/Library-logic-swap) · Library
+- [loopAngle](https://github.com/nemonesciat/TensorScript/wiki/Frames#loopangle) · Frames
+- [loopK](https://github.com/nemonesciat/TensorScript/wiki/Frames#loopk) · Frames
 - [lower](https://github.com/nemonesciat/TensorScript/wiki/Frames#lower) · Frames
 - [map](https://github.com/nemonesciat/TensorScript/wiki/Exact#map) · Exact
 - [matrix](https://github.com/nemonesciat/TensorScript/wiki/Exact#matrix) · Exact
@@ -132,6 +136,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [surface](https://github.com/nemonesciat/TensorScript/wiki/Charts#surface) · Charts
 - [sweep](https://github.com/nemonesciat/TensorScript/wiki/Commands#sweep) · Commands
 - [symbol](https://github.com/nemonesciat/TensorScript/wiki/Definitions#symbol) · Definitions
+- [tangentArea](https://github.com/nemonesciat/TensorScript/wiki/Frames#tangentarea) · Frames
 - [tensor](https://github.com/nemonesciat/TensorScript/wiki/Exact#tensor) · Exact
 - [tensor](https://github.com/nemonesciat/TensorScript/wiki/Frames#tensor) · Frames
 - [trace](https://github.com/nemonesciat/TensorScript/wiki/Exact#trace) · Exact
@@ -153,4 +158,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.21.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.22.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
