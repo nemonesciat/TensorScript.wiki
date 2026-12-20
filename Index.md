@@ -101,6 +101,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [metric.flat](https://github.com/nemonesciat/TensorScript/wiki/Library-metric-flat) · Library
 - [metric.inner](https://github.com/nemonesciat/TensorScript/wiki/Library-metric-inner) · Library
 - [metric.sharp](https://github.com/nemonesciat/TensorScript/wiki/Library-metric-sharp) · Library
+- [metricStep](https://github.com/nemonesciat/TensorScript/wiki/Frames#metricstep) · Frames
 - [mul](https://github.com/nemonesciat/TensorScript/wiki/Exact#mul) · Exact
 - [norm2](https://github.com/nemonesciat/TensorScript/wiki/Frames#norm2) · Frames
 - [ord](https://github.com/nemonesciat/TensorScript/wiki/Exact#ord) · Exact
@@ -121,6 +122,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [representation.action](https://github.com/nemonesciat/TensorScript/wiki/Library-representation-action) · Library
 - [representation.exterior](https://github.com/nemonesciat/TensorScript/wiki/Library-representation-exterior) · Library
 - [representation.symmetric](https://github.com/nemonesciat/TensorScript/wiki/Library-representation-symmetric) · Library
+- [resumeAt](https://github.com/nemonesciat/TensorScript/wiki/Frames#resumeat) · Frames
 - [return](https://github.com/nemonesciat/TensorScript/wiki/Definitions#return) · Definitions
 - [riemann](https://github.com/nemonesciat/TensorScript/wiki/Frames#riemann) · Frames
 - [run](https://github.com/nemonesciat/TensorScript/wiki/Commands#run) · Commands
@@ -171,4 +173,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.28.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.29.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
