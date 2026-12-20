@@ -97,6 +97,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [ord](https://github.com/nemonesciat/TensorScript/wiki/Exact#ord) · Exact
 - [outer](https://github.com/nemonesciat/TensorScript/wiki/Exact#outer) · Exact
 - [pair](https://github.com/nemonesciat/TensorScript/wiki/Exact#pair) · Exact
+- [pair](https://github.com/nemonesciat/TensorScript/wiki/Frames#pair) · Frames
 - [partial](https://github.com/nemonesciat/TensorScript/wiki/Charts#partial) · Charts
 - [pi](https://github.com/nemonesciat/TensorScript/wiki/Frames#pi) · Frames
 - [polynomial](https://github.com/nemonesciat/TensorScript/wiki/Charts#polynomial) · Charts
@@ -106,6 +107,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [pull](https://github.com/nemonesciat/TensorScript/wiki/Exact#pull) · Exact
 - [pullback](https://github.com/nemonesciat/TensorScript/wiki/Frames#pullback) · Frames
 - [raise](https://github.com/nemonesciat/TensorScript/wiki/Frames#raise) · Frames
+- [reframe](https://github.com/nemonesciat/TensorScript/wiki/Frames#reframe) · Frames
 - [representation.action](https://github.com/nemonesciat/TensorScript/wiki/Library-representation-action) · Library
 - [representation.exterior](https://github.com/nemonesciat/TensorScript/wiki/Library-representation-exterior) · Library
 - [representation.symmetric](https://github.com/nemonesciat/TensorScript/wiki/Library-representation-symmetric) · Library
@@ -134,6 +136,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [trace](https://github.com/nemonesciat/TensorScript/wiki/Exact#trace) · Exact
 - [transformConnection](https://github.com/nemonesciat/TensorScript/wiki/Frames#transformconnection) · Frames
 - [transformRiemann](https://github.com/nemonesciat/TensorScript/wiki/Frames#transformriemann) · Frames
+- [unframe](https://github.com/nemonesciat/TensorScript/wiki/Frames#unframe) · Frames
 - [unit](https://github.com/nemonesciat/TensorScript/wiki/Frames#unit) · Frames
 - [vector](https://github.com/nemonesciat/TensorScript/wiki/Exact#vector) · Exact
 - [vector](https://github.com/nemonesciat/TensorScript/wiki/Charts#vector) · Charts
@@ -148,4 +151,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.19.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.20.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
