@@ -59,8 +59,10 @@ The forward route gives y = (4,1,1), then 3·4 − 2·1 + 1·1 = 11. The reverse
 
 This reference follows the source revision in the same checkout. The displayed development version identifies the language package. Tensor Space has its own release numbering.
 
+[Rotational Ricci flow, cap surgery and Lean matrix import](https://github.com/nemonesciat/TensorScript/wiki/Ricci-Flow)
+
 ---
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.30.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.31.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)

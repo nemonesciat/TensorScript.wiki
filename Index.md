@@ -50,6 +50,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [exp](https://github.com/nemonesciat/TensorScript/wiki/Frames#exp) · Frames
 - [expand](https://github.com/nemonesciat/TensorScript/wiki/Definitions#expand) · Definitions
 - [flat](https://github.com/nemonesciat/TensorScript/wiki/Charts#flat) · Charts
+- [flow](https://github.com/nemonesciat/TensorScript/wiki/Commands#flow) · Commands
 - [forall](https://github.com/nemonesciat/TensorScript/wiki/Definitions#forall) · Definitions
 - [form1](https://github.com/nemonesciat/TensorScript/wiki/Charts#form1) · Charts
 - [form2](https://github.com/nemonesciat/TensorScript/wiki/Charts#form2) · Charts
@@ -80,6 +81,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [holonomy](https://github.com/nemonesciat/TensorScript/wiki/Frames#holonomy) · Frames
 - [identity](https://github.com/nemonesciat/TensorScript/wiki/Exact#identity) · Exact
 - [import](https://github.com/nemonesciat/TensorScript/wiki/Definitions#import) · Definitions
+- [import-lean](https://github.com/nemonesciat/TensorScript/wiki/Commands#import-lean) · Commands
 - [inner](https://github.com/nemonesciat/TensorScript/wiki/Frames#inner) · Frames
 - [inverse](https://github.com/nemonesciat/TensorScript/wiki/Frames#inverse) · Frames
 - [jacobian](https://github.com/nemonesciat/TensorScript/wiki/Charts#jacobian) · Charts
@@ -104,6 +106,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [metric.sharp](https://github.com/nemonesciat/TensorScript/wiki/Library-metric-sharp) · Library
 - [metricStep](https://github.com/nemonesciat/TensorScript/wiki/Frames#metricstep) · Frames
 - [mul](https://github.com/nemonesciat/TensorScript/wiki/Exact#mul) · Exact
+- [neckpinch](https://github.com/nemonesciat/TensorScript/wiki/Ricci-Flow) · Ricci-Flow
 - [norm2](https://github.com/nemonesciat/TensorScript/wiki/Frames#norm2) · Frames
 - [ord](https://github.com/nemonesciat/TensorScript/wiki/Exact#ord) · Exact
 - [outer](https://github.com/nemonesciat/TensorScript/wiki/Exact#outer) · Exact
@@ -149,6 +152,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [sub](https://github.com/nemonesciat/TensorScript/wiki/Exact#sub) · Exact
 - [sub](https://github.com/nemonesciat/TensorScript/wiki/Frames#sub) · Frames
 - [surface](https://github.com/nemonesciat/TensorScript/wiki/Charts#surface) · Charts
+- [surgery](https://github.com/nemonesciat/TensorScript/wiki/Ricci-Flow) · Ricci-Flow
 - [sweep](https://github.com/nemonesciat/TensorScript/wiki/Commands#sweep) · Commands
 - [symbol](https://github.com/nemonesciat/TensorScript/wiki/Definitions#symbol) · Definitions
 - [tangentArea](https://github.com/nemonesciat/TensorScript/wiki/Frames#tangentarea) · Frames
@@ -175,4 +179,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.30.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.31.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)

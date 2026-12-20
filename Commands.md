@@ -4,7 +4,7 @@ Use Node 24 in a TensorScript checkout. Run npm ci first. Prefix each example be
 
 ## In this chapter
 
-[run](#run) · [check](#check) · [debug](#debug) · [derive](#derive) · [json](#json) · [source](#source) · [library](#library) · [geometry](#geometry) · [sample](#sample) · [sweep](#sweep) · [workbench](#workbench) · [lean](#lean) · [bounds](#bounds) · [bounds-lean](#bounds-lean)
+[run](#run) · [check](#check) · [debug](#debug) · [derive](#derive) · [json](#json) · [source](#source) · [library](#library) · [flow](#flow) · [import-lean](#import-lean) · [geometry](#geometry) · [sample](#sample) · [sweep](#sweep) · [workbench](#workbench) · [lean](#lean) · [bounds](#bounds) · [bounds-lean](#bounds-lean)
 
 ## run
 
@@ -47,6 +47,18 @@ Read a compatible interchange file and print source. Older exact formats canonic
 `library metric.flat`
 
 Print an importable example with assumptions and a commented definition. Omit the identifier to list the offline library.
+
+## flow
+
+`flow examples/neck.tsr`
+
+Evolve a rotational metric and optionally cap both sides. See [Ricci flow](https://github.com/nemonesciat/TensorScript/wiki/Ricci-Flow).
+
+## import-lean
+
+`import-lean examples/neck.lean`
+
+Read literal square integer lists and closed equality claims as data. See [accepted syntax](https://github.com/nemonesciat/TensorScript/wiki/Ricci-Flow).
 
 ## geometry
 
@@ -127,4 +139,4 @@ assert baseline = two
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.30.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.31.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
