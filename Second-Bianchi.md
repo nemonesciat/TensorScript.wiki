@@ -1,6 +1,6 @@
 # The second Bianchi identity and the cost of a proof
 
-[Typed program](https://github.com/nemonesciat/TensorScript/blob/main/examples/second-bianchi.thm) · [Lean certificate](https://github.com/nemonesciat/TensorScript/blob/main/lean/SecondBianchi.lean) · [Proof graph](https://nemonesciat.github.io/TensorScript/data/second-bianchi.json) · [Theorem language](https://github.com/nemonesciat/TensorScript/wiki/Theorem-Language)
+[Next experiment · reconstructing the law](https://github.com/nemonesciat/TensorScript/wiki/Reconstruction) · [Typed program](https://github.com/nemonesciat/TensorScript/blob/main/examples/second-bianchi.thm) · [Lean certificate](https://github.com/nemonesciat/TensorScript/blob/main/lean/SecondBianchi.lean) · [Proof graph](https://nemonesciat.github.io/TensorScript/data/second-bianchi.json) · [Theorem language](https://github.com/nemonesciat/TensorScript/wiki/Theorem-Language)
 
 What happens to the second Bianchi identity if the directions do not commute? Keep the coordinate formula fixed and the terms that survive measure exactly the failure of the derivatives to commute on the connection coefficients.
 

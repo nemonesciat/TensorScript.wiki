@@ -1,5 +1,7 @@
 # TensorScript · A working mathematical reference
 
+[Recovering laws from perturbations](https://github.com/nemonesciat/TensorScript/wiki/Reconstruction)
+
 [Write a theorem](https://github.com/nemonesciat/TensorScript/wiki/Theorem-Language) · [Second Bianchi, commutators and proof costs](https://github.com/nemonesciat/TensorScript/wiki/Second-Bianchi)
 
 [First Bianchi from one geometric hypothesis](https://github.com/nemonesciat/TensorScript/wiki/First-Bianchi)
