@@ -23,6 +23,8 @@ For the current map X, use E = ∂φ X / cos θ and N = ∂θ X, estimated with 
 
 For general frame programs see [Frames](https://github.com/nemonesciat/TensorScript/wiki/Frames) and [the Gram example](https://github.com/nemonesciat/TensorScript/blob/main/examples/gram.tsr). Use `gram(Pair,g,u,v)` and `gramdet(g,u,v)`. In indefinite signature an independent pair can span a degenerate plane.
 
+[Inspect the crossing curves and local Jacobian](https://github.com/nemonesciat/TensorScript/wiki/Neighborhoods) in a moving tangent frame.
+
 ## Construction
 
 The implementation follows [Adam and Witold Bednorz, Analytic sphere eversion using ruled surfaces](https://arxiv.org/abs/1711.10466), equations 4, 7–8, 12 and 15 and Table 1. It uses n = 2, ω = 2, β = η = 1 and |t| ≤ 1.5, with √α = 0.45ξ. We reverse the schedule, normalize the endpoint radius to one and rescale intermediate expressions to take pole limits. At halfway h = ±1 and four distinct longitudes give one point. This construction keeps the domain S² fixed. It does not change the genus.
@@ -31,4 +33,4 @@ The implementation follows [Adam and Witold Bednorz, Analytic sphere eversion us
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.43.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.44.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)

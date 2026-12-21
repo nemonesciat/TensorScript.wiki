@@ -119,6 +119,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [leftLab](https://github.com/nemonesciat/TensorScript/wiki/Live-Labs) · Live-Labs
 - [library](https://github.com/nemonesciat/TensorScript/wiki/Commands#library) · Commands
 - [live](https://github.com/nemonesciat/TensorScript/wiki/Commands#live) · Commands
+- [local](https://github.com/nemonesciat/TensorScript/wiki/Commands#local) · Commands
 - [logic.swap](https://github.com/nemonesciat/TensorScript/wiki/Library-logic-swap) · Library
 - [loopAngle](https://github.com/nemonesciat/TensorScript/wiki/Frames#loopangle) · Frames
 - [loopK](https://github.com/nemonesciat/TensorScript/wiki/Frames#loopk) · Frames
@@ -225,4 +226,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.43.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.44.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
