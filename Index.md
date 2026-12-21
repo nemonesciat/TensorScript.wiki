@@ -171,6 +171,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [newNotebook](https://github.com/nemonesciat/TensorScript/wiki/Notebook) · Notebook
 - [nonzero](https://github.com/nemonesciat/TensorScript/wiki/Exact#nonzero) · Exact
 - [norm2](https://github.com/nemonesciat/TensorScript/wiki/Frames#norm2) · Frames
+- [nullity](https://github.com/nemonesciat/TensorScript/wiki/Exact#nullity) · Exact
 - [observe](https://github.com/nemonesciat/TensorScript/wiki/Discovery) · Discovery
 - [ord](https://github.com/nemonesciat/TensorScript/wiki/Exact#ord) · Exact
 - [outer](https://github.com/nemonesciat/TensorScript/wiki/Exact#outer) · Exact
@@ -194,6 +195,8 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [pullback](https://github.com/nemonesciat/TensorScript/wiki/Frames#pullback) · Frames
 - [raise](https://github.com/nemonesciat/TensorScript/wiki/Frames#raise) · Frames
 - [raiseLab](https://github.com/nemonesciat/TensorScript/wiki/Live-Labs) · Live-Labs
+- [rank](https://github.com/nemonesciat/TensorScript/wiki/Exact#rank) · Exact
+- [rank-lean](https://github.com/nemonesciat/TensorScript/wiki/Commands#rank-lean) · Commands
 - [readNotebook](https://github.com/nemonesciat/TensorScript/wiki/Notebook) · Notebook
 - [rebase](https://github.com/nemonesciat/TensorScript/wiki/Exact#rebase) · Exact
 - [refineScan](https://github.com/nemonesciat/TensorScript/wiki/Discovery) · Discovery
