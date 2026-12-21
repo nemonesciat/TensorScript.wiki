@@ -111,6 +111,8 @@ This reference follows the source revision in the same checkout. The displayed d
 
 [Live laboratory nodes and connected simulations](https://github.com/nemonesciat/TensorScript/wiki/Live-Labs)
 
+[Arithmetic realizations](https://github.com/nemonesciat/TensorScript/wiki/Arithmetic-Realizations)
+
 ---
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
