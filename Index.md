@@ -94,6 +94,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [forms.hodge](https://github.com/nemonesciat/TensorScript/wiki/Library-forms-hodge) · Library
 - [forms.wedge](https://github.com/nemonesciat/TensorScript/wiki/Library-forms-wedge) · Library
 - [frame](https://github.com/nemonesciat/TensorScript/wiki/Frames#frame) · Frames
+- [fromInt](https://github.com/nemonesciat/TensorScript/wiki/Exact#fromint) · Exact
 - [gauge.curvature](https://github.com/nemonesciat/TensorScript/wiki/Library-gauge-curvature) · Library
 - [gaussian](https://github.com/nemonesciat/TensorScript/wiki/Frames#gaussian) · Frames
 - [generic](https://github.com/nemonesciat/TensorScript/wiki/Definitions#generic) · Definitions
@@ -155,6 +156,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [neckpinch](https://github.com/nemonesciat/TensorScript/wiki/Ricci-Flow) · Ricci-Flow
 - [neighborhood](https://github.com/nemonesciat/TensorScript/wiki/Commands#neighborhood) · Commands
 - [newNotebook](https://github.com/nemonesciat/TensorScript/wiki/Notebook) · Notebook
+- [nonzero](https://github.com/nemonesciat/TensorScript/wiki/Exact#nonzero) · Exact
 - [norm2](https://github.com/nemonesciat/TensorScript/wiki/Frames#norm2) · Frames
 - [observe](https://github.com/nemonesciat/TensorScript/wiki/Discovery) · Discovery
 - [ord](https://github.com/nemonesciat/TensorScript/wiki/Exact#ord) · Exact
