@@ -1,6 +1,6 @@
 # TensorScript · A working mathematical reference
 
-[Mathematical conformance](https://github.com/nemonesciat/TensorScript/wiki/Conformance) · [Exact witnesses and counterexamples](https://github.com/nemonesciat/TensorScript/wiki/Finite-Evidence)
+[Exact scalar domains](https://github.com/nemonesciat/TensorScript/wiki/Scalar-Domains) · [Mathematical conformance](https://github.com/nemonesciat/TensorScript/wiki/Conformance) · [Exact witnesses and counterexamples](https://github.com/nemonesciat/TensorScript/wiki/Finite-Evidence)
 
 [Predicting the order of gradient updates](https://github.com/nemonesciat/TensorScript/wiki/Schedule-Order)
 

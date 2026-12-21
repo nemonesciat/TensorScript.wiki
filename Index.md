@@ -4,6 +4,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 - [End](https://github.com/nemonesciat/TensorScript/wiki/Definitions#end-type) · Definitions
 - [Int](https://github.com/nemonesciat/TensorScript/wiki/Exact#int) · Exact
+- [Rat](https://github.com/nemonesciat/TensorScript/wiki/Exact#rat) · Exact
 - [abstract](https://github.com/nemonesciat/TensorScript/wiki/Commands#abstract) · Commands
 - [abstract-lean](https://github.com/nemonesciat/TensorScript/wiki/Commands#abstract-lean) · Commands
 - [add](https://github.com/nemonesciat/TensorScript/wiki/Exact#add) · Exact
@@ -65,9 +66,11 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [discover](https://github.com/nemonesciat/TensorScript/wiki/Commands#discover) · Commands
 - [discover](https://github.com/nemonesciat/TensorScript/wiki/Discovery) · Discovery
 - [disk-curvature](https://github.com/nemonesciat/TensorScript/wiki/Commands#disk-curvature) · Commands
+- [div](https://github.com/nemonesciat/TensorScript/wiki/Exact#div) · Exact
 - [div](https://github.com/nemonesciat/TensorScript/wiki/Charts#div) · Charts
 - [div](https://github.com/nemonesciat/TensorScript/wiki/Frames#div) · Frames
 - [divergence](https://github.com/nemonesciat/TensorScript/wiki/Frames#divergence) · Frames
+- [domain](https://github.com/nemonesciat/TensorScript/wiki/Exact#domain) · Exact
 - [dual.pullback](https://github.com/nemonesciat/TensorScript/wiki/Library-dual-pullback) · Library
 - [einstein](https://github.com/nemonesciat/TensorScript/wiki/Frames#einstein) · Frames
 - [end](https://github.com/nemonesciat/TensorScript/wiki/Definitions#end) · Definitions
