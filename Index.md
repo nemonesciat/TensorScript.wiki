@@ -89,6 +89,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [gauge.curvature](https://github.com/nemonesciat/TensorScript/wiki/Library-gauge-curvature) · Library
 - [gaussian](https://github.com/nemonesciat/TensorScript/wiki/Frames#gaussian) · Frames
 - [generic](https://github.com/nemonesciat/TensorScript/wiki/Definitions#generic) · Definitions
+- [geodesic-atlas](https://github.com/nemonesciat/TensorScript/wiki/Commands#geodesic-atlas) · Commands
 - [geometry](https://github.com/nemonesciat/TensorScript/wiki/Commands#geometry) · Commands
 - [geometry.christoffel](https://github.com/nemonesciat/TensorScript/wiki/Library-geometry-christoffel) · Library
 - [geometry.covariant](https://github.com/nemonesciat/TensorScript/wiki/Library-geometry-covariant) · Library
@@ -229,4 +230,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.47.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.48.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
