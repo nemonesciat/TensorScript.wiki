@@ -222,6 +222,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [vector](https://github.com/nemonesciat/TensorScript/wiki/Charts#vector) · Charts
 - [vectorfield](https://github.com/nemonesciat/TensorScript/wiki/Frames#vectorfield) · Frames
 - [vertex3](https://github.com/nemonesciat/TensorScript/wiki/Frames#vertex3) · Frames
+- [views](https://github.com/nemonesciat/TensorScript/wiki/Commands#views) · Commands
 - [wedge](https://github.com/nemonesciat/TensorScript/wiki/Charts#wedge) · Charts
 - [weyl](https://github.com/nemonesciat/TensorScript/wiki/Frames#weyl) · Frames
 - [wire](https://github.com/nemonesciat/TensorScript/wiki/Exact#wire) · Exact
@@ -233,4 +234,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.50.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.51.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)

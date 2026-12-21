@@ -2,6 +2,8 @@
 
 [Guided language and proof roadmap](https://github.com/nemonesciat/TensorScript/blob/main/ROADMAP.md) · [Studio roadmap](https://github.com/nemonesciat/Tensor-Space/blob/main/ROADMAP.md)
 
+[Studio views and tensor types](https://github.com/nemonesciat/TensorScript/wiki/Studio-Views)
+
 [Shared geometry and typed ports](https://github.com/nemonesciat/TensorScript/wiki/Shared-Geometry)
 
 [Tensor gluing on overlapping regions](https://github.com/nemonesciat/TensorScript/wiki/Tensor-Gluing)
@@ -103,4 +105,4 @@ This reference follows the source revision in the same checkout. The displayed d
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.50.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.51.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
