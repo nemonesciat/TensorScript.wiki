@@ -1,5 +1,7 @@
 # TensorScript · A working mathematical reference
 
+[Dimension-independent map laws and linear certificates](https://github.com/nemonesciat/TensorScript/wiki/Linear-Certificates)
+
 [Linear algebra and change of basis](https://github.com/nemonesciat/TensorScript/wiki/Linear-Algebra)
 
 [Scalar extension and nonzero assumptions](https://github.com/nemonesciat/TensorScript/wiki/Scalar-Extension)

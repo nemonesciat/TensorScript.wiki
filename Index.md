@@ -135,9 +135,12 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [laplaceBeltrami](https://github.com/nemonesciat/TensorScript/wiki/Frames#laplacebeltrami) · Frames
 - [laplacian](https://github.com/nemonesciat/TensorScript/wiki/Charts#laplacian) · Charts
 - [lean](https://github.com/nemonesciat/TensorScript/wiki/Commands#lean) · Commands
+- [leftInverse](https://github.com/nemonesciat/TensorScript/wiki/Exact#leftinverse) · Exact
 - [leftLab](https://github.com/nemonesciat/TensorScript/wiki/Live-Labs) · Live-Labs
 - [library](https://github.com/nemonesciat/TensorScript/wiki/Commands#library) · Commands
 - [linear](https://github.com/nemonesciat/TensorScript/wiki/Commands#linear) · Commands
+- [linear-certificate](https://github.com/nemonesciat/TensorScript/wiki/Commands#linear-certificate) · Commands
+- [linear-lean](https://github.com/nemonesciat/TensorScript/wiki/Commands#linear-lean) · Commands
 - [link-disks](https://github.com/nemonesciat/TensorScript/wiki/Commands#link-disks) · Commands
 - [live](https://github.com/nemonesciat/TensorScript/wiki/Commands#live) · Commands
 - [local](https://github.com/nemonesciat/TensorScript/wiki/Commands#local) · Commands
@@ -146,6 +149,8 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [loopK](https://github.com/nemonesciat/TensorScript/wiki/Frames#loopk) · Frames
 - [lower](https://github.com/nemonesciat/TensorScript/wiki/Frames#lower) · Frames
 - [map](https://github.com/nemonesciat/TensorScript/wiki/Exact#map) · Exact
+- [map-law](https://github.com/nemonesciat/TensorScript/wiki/Commands#map-law) · Commands
+- [map-law-lean](https://github.com/nemonesciat/TensorScript/wiki/Commands#map-law-lean) · Commands
 - [matrix](https://github.com/nemonesciat/TensorScript/wiki/Exact#matrix) · Exact
 - [matrix](https://github.com/nemonesciat/TensorScript/wiki/Charts#matrix) · Charts
 - [meanCurvature](https://github.com/nemonesciat/TensorScript/wiki/Frames#meancurvature) · Frames
@@ -195,6 +200,8 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [reframe](https://github.com/nemonesciat/TensorScript/wiki/Frames#reframe) · Frames
 - [reliefLab](https://github.com/nemonesciat/TensorScript/wiki/Live-Labs) · Live-Labs
 - [replay-evidence](https://github.com/nemonesciat/TensorScript/wiki/Commands#replay-evidence) · Commands
+- [replay-law](https://github.com/nemonesciat/TensorScript/wiki/Commands#replay-law) · Commands
+- [replay-linear](https://github.com/nemonesciat/TensorScript/wiki/Commands#replay-linear) · Commands
 - [representation.action](https://github.com/nemonesciat/TensorScript/wiki/Library-representation-action) · Library
 - [representation.exterior](https://github.com/nemonesciat/TensorScript/wiki/Library-representation-exterior) · Library
 - [representation.symmetric](https://github.com/nemonesciat/TensorScript/wiki/Library-representation-symmetric) · Library
