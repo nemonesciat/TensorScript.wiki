@@ -37,6 +37,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [compareMetrics](https://github.com/nemonesciat/TensorScript/wiki/Notebook) · Notebook
 - [compose](https://github.com/nemonesciat/TensorScript/wiki/Exact#compose) · Exact
 - [compose2](https://github.com/nemonesciat/TensorScript/wiki/Frames#compose2) · Frames
+- [conform](https://github.com/nemonesciat/TensorScript/wiki/Commands#conform) · Commands
 - [connection](https://github.com/nemonesciat/TensorScript/wiki/Definitions#connection) · Definitions
 - [connection](https://github.com/nemonesciat/TensorScript/wiki/Frames#connection) · Frames
 - [continueFlow](https://github.com/nemonesciat/TensorScript/wiki/Ricci-Flow) · Ricci-Flow
@@ -162,6 +163,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [partial](https://github.com/nemonesciat/TensorScript/wiki/Charts#partial) · Charts
 - [pi](https://github.com/nemonesciat/TensorScript/wiki/Frames#pi) · Frames
 - [polynomial](https://github.com/nemonesciat/TensorScript/wiki/Charts#polynomial) · Charts
+- [polynomial-lean](https://github.com/nemonesciat/TensorScript/wiki/Commands#polynomial-lean) · Commands
 - [ports](https://github.com/nemonesciat/TensorScript/wiki/Commands#ports) · Commands
 - [primePart](https://github.com/nemonesciat/TensorScript/wiki/Exact#primepart) · Exact
 - [project](https://github.com/nemonesciat/TensorScript/wiki/Frames#project) · Frames
