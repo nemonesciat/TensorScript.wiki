@@ -17,6 +17,8 @@ C = probe(0,0,1)
 
 Use `tsr inspect examples/inspect-wave.tsr` to return all tensor components at each center, the selected component's Taylor coefficients, per-order errors and the comparison grid. The math IR stores the validated plan and source for replay. Use `examples/inspect-mixed.tsr` to test polynomial reproduction.
 
+For comparisons in one tangent space, see [covariant Taylor expansions](https://github.com/nemonesciat/TensorScript/wiki/Covariant-Taylor).
+
 ## Source in order
 
 - `inspect Name(x,y,z)` declares two to eight distinct real coordinates. The functions sin, cos, exp and the constant pi are reserved.
@@ -39,4 +41,4 @@ These are ordinary coordinate expansions. Use [local Jacobians](https://github.c
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.45.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.46.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)

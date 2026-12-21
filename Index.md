@@ -43,6 +43,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [cos](https://github.com/nemonesciat/TensorScript/wiki/Frames#cos) · Frames
 - [covariant](https://github.com/nemonesciat/TensorScript/wiki/Definitions#covariant) · Definitions
 - [covariant](https://github.com/nemonesciat/TensorScript/wiki/Frames#covariant) · Frames
+- [covariant-taylor](https://github.com/nemonesciat/TensorScript/wiki/Commands#covariant-taylor) · Commands
 - [covector](https://github.com/nemonesciat/TensorScript/wiki/Exact#covector) · Exact
 - [crossEdge](https://github.com/nemonesciat/TensorScript/wiki/Frames#crossedge) · Frames
 - [curl](https://github.com/nemonesciat/TensorScript/wiki/Charts#curl) · Charts
@@ -227,4 +228,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.45.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.46.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
