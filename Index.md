@@ -61,6 +61,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [dim](https://github.com/nemonesciat/TensorScript/wiki/Exact#dim) · Exact
 - [discover](https://github.com/nemonesciat/TensorScript/wiki/Commands#discover) · Commands
 - [discover](https://github.com/nemonesciat/TensorScript/wiki/Discovery) · Discovery
+- [disk-curvature](https://github.com/nemonesciat/TensorScript/wiki/Commands#disk-curvature) · Commands
 - [div](https://github.com/nemonesciat/TensorScript/wiki/Charts#div) · Charts
 - [div](https://github.com/nemonesciat/TensorScript/wiki/Frames#div) · Frames
 - [divergence](https://github.com/nemonesciat/TensorScript/wiki/Frames#divergence) · Frames
@@ -234,4 +235,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.51.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.52.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
