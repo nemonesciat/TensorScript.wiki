@@ -202,6 +202,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [tangentArea](https://github.com/nemonesciat/TensorScript/wiki/Frames#tangentarea) · Frames
 - [tensor](https://github.com/nemonesciat/TensorScript/wiki/Exact#tensor) · Exact
 - [tensor](https://github.com/nemonesciat/TensorScript/wiki/Frames#tensor) · Frames
+- [topology](https://github.com/nemonesciat/TensorScript/wiki/Commands#topology) · Commands
 - [torsionFree](https://github.com/nemonesciat/TensorScript/wiki/Definitions#torsionfree) · Definitions
 - [trace](https://github.com/nemonesciat/TensorScript/wiki/Exact#trace) · Exact
 - [transformConnection](https://github.com/nemonesciat/TensorScript/wiki/Frames#transformconnection) · Frames
@@ -224,4 +225,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.42.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.43.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
