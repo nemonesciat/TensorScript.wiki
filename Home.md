@@ -1,5 +1,9 @@
 # TensorScript · A working mathematical reference
 
+[First Bianchi from one geometric hypothesis](https://github.com/nemonesciat/TensorScript/wiki/First-Bianchi)
+
+[Proof paths and the minimum cost of a rewrite](https://github.com/nemonesciat/TensorScript/wiki/Proof-Paths)
+
 [Guided language and proof roadmap](https://github.com/nemonesciat/TensorScript/blob/main/ROADMAP.md) · [Studio roadmap](https://github.com/nemonesciat/Tensor-Space/blob/main/ROADMAP.md)
 
 [Studio views and tensor types](https://github.com/nemonesciat/TensorScript/wiki/Studio-Views)

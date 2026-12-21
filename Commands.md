@@ -4,7 +4,19 @@ Use Node 24 in a TensorScript checkout. Run npm ci first. Prefix each example be
 
 ## In this chapter
 
-[run](#run) · [check](#check) · [debug](#debug) · [ir](#ir) · [metric](#metric) · [wires](#wires) · [world](#world) · [disk-curvature](#disk-curvature) · [views](#views) · [ports](#ports) · [link-disks](#link-disks) · [glue-fields](#glue-fields) · [geodesic-atlas](#geodesic-atlas) · [neighborhood](#neighborhood) · [covariant-taylor](#covariant-taylor) · [inspect](#inspect) · [local](#local) · [topology](#topology) · [spacetime](#spacetime) · [abstract-lean](#abstract-lean) · [abstract](#abstract) · [algebra](#algebra) · [derive](#derive) · [json](#json) · [source](#source) · [library](#library) · [proof](#proof) · [proof-lean](#proof-lean) · [discover](#discover) · [compare](#compare) · [live](#live) · [flow-proof](#flow-proof) · [flow-lean](#flow-lean) · [flow](#flow) · [import-lean](#import-lean) · [geometry](#geometry) · [sample](#sample) · [sweep](#sweep) · [workbench](#workbench) · [lean](#lean) · [bounds](#bounds) · [bounds-lean](#bounds-lean)
+[proof-path](#proof-path) · [proof-replay](#proof-replay) · [run](#run) · [check](#check) · [debug](#debug) · [ir](#ir) · [metric](#metric) · [wires](#wires) · [world](#world) · [disk-curvature](#disk-curvature) · [views](#views) · [ports](#ports) · [link-disks](#link-disks) · [glue-fields](#glue-fields) · [geodesic-atlas](#geodesic-atlas) · [neighborhood](#neighborhood) · [covariant-taylor](#covariant-taylor) · [inspect](#inspect) · [local](#local) · [topology](#topology) · [spacetime](#spacetime) · [bianchi](#bianchi) · [bianchi-lean](#bianchi-lean) · [abstract-lean](#abstract-lean) · [abstract](#abstract) · [algebra](#algebra) · [derive](#derive) · [json](#json) · [source](#source) · [library](#library) · [proof](#proof) · [proof-lean](#proof-lean) · [discover](#discover) · [compare](#compare) · [live](#live) · [flow-proof](#flow-proof) · [flow-lean](#flow-lean) · [flow](#flow) · [import-lean](#import-lean) · [geometry](#geometry) · [sample](#sample) · [sweep](#sweep) · [workbench](#workbench) · [lean](#lean) · [bounds](#bounds) · [bounds-lean](#bounds-lean)
+
+## proof-path
+
+`proof-path examples/commuting.json`
+
+Find an adjacent-swap certificate of least height and then least area for two commuting matrix actions. See [Proof paths](https://github.com/nemonesciat/TensorScript/wiki/Proof-Paths).
+
+## proof-replay
+
+`proof-replay examples/commuting-witness.json`
+
+Check a complete certificate independently, including the minimum for its embedded problem. See [Proof paths](https://github.com/nemonesciat/TensorScript/wiki/Proof-Paths).
 
 ## run
 
@@ -119,6 +131,18 @@ Compute the immersion, differential, Gram matrix and pushed tangent dyad.
 `spacetime examples/spacetime-1.tsr`
 
 Derive static spherical curvature and optionally trace an equatorial geodesic.
+
+## bianchi
+
+`bianchi examples/connection-1.tsr`
+
+Pair twelve signed terms using field symmetry. See [First Bianchi](https://github.com/nemonesciat/TensorScript/wiki/First-Bianchi).
+
+## bianchi-lean
+
+`bianchi-lean examples/connection-1.tsr`
+
+Emit the standalone coordinate proof and six checked cancellations. See [First Bianchi](https://github.com/nemonesciat/TensorScript/wiki/First-Bianchi).
 
 ## abstract-lean
 

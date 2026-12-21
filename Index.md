@@ -22,6 +22,8 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [assert](https://github.com/nemonesciat/TensorScript/wiki/Definitions#assert) · Definitions
 - [assert](https://github.com/nemonesciat/TensorScript/wiki/Charts#assert) · Charts
 - [assume](https://github.com/nemonesciat/TensorScript/wiki/Definitions#assume) · Definitions
+- [bianchi](https://github.com/nemonesciat/TensorScript/wiki/Commands#bianchi) · Commands
+- [bianchi-lean](https://github.com/nemonesciat/TensorScript/wiki/Commands#bianchi-lean) · Commands
 - [bounds](https://github.com/nemonesciat/TensorScript/wiki/Commands#bounds) · Commands
 - [bounds-lean](https://github.com/nemonesciat/TensorScript/wiki/Commands#bounds-lean) · Commands
 - [category.square](https://github.com/nemonesciat/TensorScript/wiki/Library-category-square) · Library
@@ -164,6 +166,8 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [project](https://github.com/nemonesciat/TensorScript/wiki/Frames#project) · Frames
 - [proof](https://github.com/nemonesciat/TensorScript/wiki/Commands#proof) · Commands
 - [proof-lean](https://github.com/nemonesciat/TensorScript/wiki/Commands#proof-lean) · Commands
+- [proof-path](https://github.com/nemonesciat/TensorScript/wiki/Commands#proof-path) · Commands
+- [proof-replay](https://github.com/nemonesciat/TensorScript/wiki/Commands#proof-replay) · Commands
 - [prove](https://github.com/nemonesciat/TensorScript/wiki/Definitions#prove) · Definitions
 - [pull](https://github.com/nemonesciat/TensorScript/wiki/Exact#pull) · Exact
 - [pullback](https://github.com/nemonesciat/TensorScript/wiki/Frames#pullback) · Frames
