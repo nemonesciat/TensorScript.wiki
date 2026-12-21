@@ -1,5 +1,7 @@
 # TensorScript · A working mathematical reference
 
+[Linear algebra and change of basis](https://github.com/nemonesciat/TensorScript/wiki/Linear-Algebra)
+
 [Scalar extension and nonzero assumptions](https://github.com/nemonesciat/TensorScript/wiki/Scalar-Extension)
 
 [Exact scalar domains](https://github.com/nemonesciat/TensorScript/wiki/Scalar-Domains) · [Mathematical conformance](https://github.com/nemonesciat/TensorScript/wiki/Conformance) · [Exact witnesses and counterexamples](https://github.com/nemonesciat/TensorScript/wiki/Finite-Evidence)
