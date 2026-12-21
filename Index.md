@@ -62,6 +62,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [discover](https://github.com/nemonesciat/TensorScript/wiki/Discovery) · Discovery
 - [div](https://github.com/nemonesciat/TensorScript/wiki/Charts#div) · Charts
 - [div](https://github.com/nemonesciat/TensorScript/wiki/Frames#div) · Frames
+- [divergence](https://github.com/nemonesciat/TensorScript/wiki/Frames#divergence) · Frames
 - [dual.pullback](https://github.com/nemonesciat/TensorScript/wiki/Library-dual-pullback) · Library
 - [einstein](https://github.com/nemonesciat/TensorScript/wiki/Frames#einstein) · Frames
 - [end](https://github.com/nemonesciat/TensorScript/wiki/Definitions#end) · Definitions
@@ -128,9 +129,11 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [meanCurvature](https://github.com/nemonesciat/TensorScript/wiki/Frames#meancurvature) · Frames
 - [measure](https://github.com/nemonesciat/TensorScript/wiki/Bounds#measure) · Bounds
 - [metric](https://github.com/nemonesciat/TensorScript/wiki/Frames#metric) · Frames
+- [metric](https://github.com/nemonesciat/TensorScript/wiki/Commands#metric) · Commands
 - [metric.flat](https://github.com/nemonesciat/TensorScript/wiki/Library-metric-flat) · Library
 - [metric.inner](https://github.com/nemonesciat/TensorScript/wiki/Library-metric-inner) · Library
 - [metric.sharp](https://github.com/nemonesciat/TensorScript/wiki/Library-metric-sharp) · Library
+- [metricChart](https://github.com/nemonesciat/TensorScript/wiki/Frames#metricchart) · Frames
 - [metricCsv](https://github.com/nemonesciat/TensorScript/wiki/Notebook) · Notebook
 - [metricLab](https://github.com/nemonesciat/TensorScript/wiki/Live-Labs) · Live-Labs
 - [metricStep](https://github.com/nemonesciat/TensorScript/wiki/Frames#metricstep) · Frames
@@ -220,4 +223,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.40.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.41.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)

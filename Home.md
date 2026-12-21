@@ -1,5 +1,7 @@
 # TensorScript · A working mathematical reference
 
+[Metric-compatible symbolic geometry](https://github.com/nemonesciat/TensorScript/wiki/Metric-Charts)
+
 [Automatic covariant differentiation](https://github.com/nemonesciat/TensorScript/wiki/Connections)
 
 [Abstract indices and the Bianchi identities](https://github.com/nemonesciat/TensorScript/wiki/Bianchi)
@@ -81,4 +83,4 @@ This reference follows the source revision in the same checkout. The displayed d
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.40.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.41.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
