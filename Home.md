@@ -1,5 +1,7 @@
 # TensorScript · A working mathematical reference
 
+[Write a theorem](https://github.com/nemonesciat/TensorScript/wiki/Theorem-Language) · [Second Bianchi, commutators and proof costs](https://github.com/nemonesciat/TensorScript/wiki/Second-Bianchi)
+
 [First Bianchi from one geometric hypothesis](https://github.com/nemonesciat/TensorScript/wiki/First-Bianchi)
 
 [Proof paths and the minimum cost of a rewrite](https://github.com/nemonesciat/TensorScript/wiki/Proof-Paths)

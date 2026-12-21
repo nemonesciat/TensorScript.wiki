@@ -215,6 +215,8 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [tangentArea](https://github.com/nemonesciat/TensorScript/wiki/Frames#tangentarea) · Frames
 - [tensor](https://github.com/nemonesciat/TensorScript/wiki/Exact#tensor) · Exact
 - [tensor](https://github.com/nemonesciat/TensorScript/wiki/Frames#tensor) · Frames
+- [theorem](https://github.com/nemonesciat/TensorScript/wiki/Commands#theorem) · Commands
+- [theorem-lean](https://github.com/nemonesciat/TensorScript/wiki/Commands#theorem-lean) · Commands
 - [topology](https://github.com/nemonesciat/TensorScript/wiki/Commands#topology) · Commands
 - [torsionFree](https://github.com/nemonesciat/TensorScript/wiki/Definitions#torsionfree) · Definitions
 - [trace](https://github.com/nemonesciat/TensorScript/wiki/Exact#trace) · Exact

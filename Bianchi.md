@@ -1,6 +1,6 @@
 # Abstract indices and the Bianchi identities
 
-[Full coordinate proof in Lean](https://github.com/nemonesciat/TensorScript/wiki/First-Bianchi) · [Launch the workshop](https://nemonesciat.github.io/Tensor-Space/bianchi-082.html#bianchi) · [Fixed component algebra](https://github.com/nemonesciat/TensorScript/wiki/Algebra)
+[Second Bianchi with typed lemmas](https://github.com/nemonesciat/TensorScript/wiki/Second-Bianchi) · [Full coordinate proof in Lean](https://github.com/nemonesciat/TensorScript/wiki/First-Bianchi) · [Launch the workshop](https://nemonesciat.github.io/Tensor-Space/bianchi-082.html#bianchi) · [Fixed component algebra](https://github.com/nemonesciat/TensorScript/wiki/Algebra)
 
 The examples here use explicit slots. [Automatic covariant differentiation](https://github.com/nemonesciat/TensorScript/wiki/Connections) generates the expansions directly from a connection.
 
