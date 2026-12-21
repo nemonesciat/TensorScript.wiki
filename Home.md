@@ -1,5 +1,7 @@
 # TensorScript · A working mathematical reference
 
+[Guided language and proof roadmap](https://github.com/nemonesciat/TensorScript/blob/main/ROADMAP.md) · [Studio roadmap](https://github.com/nemonesciat/Tensor-Space/blob/main/ROADMAP.md)
+
 [Tensor gluing on overlapping regions](https://github.com/nemonesciat/TensorScript/wiki/Tensor-Gluing)
 
 [Geodesic atlas and cut loci](https://github.com/nemonesciat/TensorScript/wiki/Geodesic-Atlas)
