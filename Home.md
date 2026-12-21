@@ -1,5 +1,7 @@
 # TensorScript · A working mathematical reference
 
+[Geodesic neighborhoods and reconstruction](https://github.com/nemonesciat/TensorScript/wiki/Geodesic-Neighborhoods)
+
 [Covariant Taylor expansions and transport](https://github.com/nemonesciat/TensorScript/wiki/Covariant-Taylor)
 
 [Local Geometry Inspector · Taylor comparisons](https://github.com/nemonesciat/TensorScript/wiki/Inspector)
@@ -93,4 +95,4 @@ This reference follows the source revision in the same checkout. The displayed d
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.46.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.47.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)

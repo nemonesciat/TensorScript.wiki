@@ -142,6 +142,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [metricStep](https://github.com/nemonesciat/TensorScript/wiki/Frames#metricstep) · Frames
 - [mul](https://github.com/nemonesciat/TensorScript/wiki/Exact#mul) · Exact
 - [neckpinch](https://github.com/nemonesciat/TensorScript/wiki/Ricci-Flow) · Ricci-Flow
+- [neighborhood](https://github.com/nemonesciat/TensorScript/wiki/Commands#neighborhood) · Commands
 - [newNotebook](https://github.com/nemonesciat/TensorScript/wiki/Notebook) · Notebook
 - [norm2](https://github.com/nemonesciat/TensorScript/wiki/Frames#norm2) · Frames
 - [observe](https://github.com/nemonesciat/TensorScript/wiki/Discovery) · Discovery
@@ -228,4 +229,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.46.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.47.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)

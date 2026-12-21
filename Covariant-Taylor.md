@@ -16,6 +16,8 @@ detour = 0.45
 
 Run `tsr covariant-taylor examples/covariant-taylor-1.tsr`. The CLI returns the Taylor coefficients, sampled values, transport matrices, metric drift and errors. The math IR stores the replay plan.
 
+Use the [Geodesic Neighborhood Laboratory](https://github.com/nemonesciat/TensorScript/wiki/Geodesic-Neighborhoods) to compare directions from one point.
+
 ## Reading the program
 
 - Declare two coordinates. The metric line lists g₁₁, g₁₂, g₂₂. The solver requires a positive definite metric at integration samples.
@@ -41,4 +43,4 @@ All transport residuals are numerical and include integration and rounding error
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.46.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.47.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
