@@ -188,6 +188,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [sin](https://github.com/nemonesciat/TensorScript/wiki/Frames#sin) · Frames
 - [source](https://github.com/nemonesciat/TensorScript/wiki/Commands#source) · Commands
 - [space](https://github.com/nemonesciat/TensorScript/wiki/Exact#space) · Exact
+- [spacetime](https://github.com/nemonesciat/TensorScript/wiki/Commands#spacetime) · Commands
 - [star](https://github.com/nemonesciat/TensorScript/wiki/Charts#star) · Charts
 - [stitch](https://github.com/nemonesciat/TensorScript/wiki/Frames#stitch) · Frames
 - [stokes](https://github.com/nemonesciat/TensorScript/wiki/Charts#stokes) · Charts
@@ -223,4 +224,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.41.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.42.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
