@@ -70,6 +70,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [dual.pullback](https://github.com/nemonesciat/TensorScript/wiki/Library-dual-pullback) · Library
 - [einstein](https://github.com/nemonesciat/TensorScript/wiki/Frames#einstein) · Frames
 - [end](https://github.com/nemonesciat/TensorScript/wiki/Definitions#end) · Definitions
+- [evidence](https://github.com/nemonesciat/TensorScript/wiki/Commands#evidence) · Commands
 - [exists](https://github.com/nemonesciat/TensorScript/wiki/Definitions#exists) · Definitions
 - [exp](https://github.com/nemonesciat/TensorScript/wiki/Frames#exp) · Frames
 - [expand](https://github.com/nemonesciat/TensorScript/wiki/Definitions#expand) · Definitions
@@ -177,6 +178,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [refineScan](https://github.com/nemonesciat/TensorScript/wiki/Discovery) · Discovery
 - [reframe](https://github.com/nemonesciat/TensorScript/wiki/Frames#reframe) · Frames
 - [reliefLab](https://github.com/nemonesciat/TensorScript/wiki/Live-Labs) · Live-Labs
+- [replay-evidence](https://github.com/nemonesciat/TensorScript/wiki/Commands#replay-evidence) · Commands
 - [representation.action](https://github.com/nemonesciat/TensorScript/wiki/Library-representation-action) · Library
 - [representation.exterior](https://github.com/nemonesciat/TensorScript/wiki/Library-representation-exterior) · Library
 - [representation.symmetric](https://github.com/nemonesciat/TensorScript/wiki/Library-representation-symmetric) · Library

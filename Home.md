@@ -1,5 +1,7 @@
 # TensorScript · A working mathematical reference
 
+[Exact witnesses and counterexamples](https://github.com/nemonesciat/TensorScript/wiki/Finite-Evidence)
+
 [Predicting the order of gradient updates](https://github.com/nemonesciat/TensorScript/wiki/Schedule-Order)
 
 [Recovering laws from perturbations](https://github.com/nemonesciat/TensorScript/wiki/Reconstruction)
