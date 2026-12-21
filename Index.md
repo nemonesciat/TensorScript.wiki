@@ -97,6 +97,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [geometry.pullMetric](https://github.com/nemonesciat/TensorScript/wiki/Library-geometry-pullMetric) · Library
 - [geometry.ricci](https://github.com/nemonesciat/TensorScript/wiki/Library-geometry-ricci) · Library
 - [given](https://github.com/nemonesciat/TensorScript/wiki/Bounds#given) · Bounds
+- [glue-fields](https://github.com/nemonesciat/TensorScript/wiki/Commands#glue-fields) · Commands
 - [goal](https://github.com/nemonesciat/TensorScript/wiki/Bounds#goal) · Bounds
 - [grad](https://github.com/nemonesciat/TensorScript/wiki/Charts#grad) · Charts
 - [grad](https://github.com/nemonesciat/TensorScript/wiki/Frames#grad) · Frames
@@ -230,4 +231,4 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 
 [Home](https://github.com/nemonesciat/TensorScript/wiki/Home) · [Language index](https://github.com/nemonesciat/TensorScript/wiki/Index) · [Imports](https://github.com/nemonesciat/TensorScript/wiki/Library) · [Examples](https://github.com/nemonesciat/TensorScript/wiki/Examples) · [CLI](https://github.com/nemonesciat/TensorScript/wiki/Commands)
 
-TensorScript 0.48.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
+TensorScript 0.49.0-dev.0 · [Maintain this reference](https://github.com/nemonesciat/TensorScript/blob/main/CONTRIBUTING.md)
