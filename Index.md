@@ -66,6 +66,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [det](https://github.com/nemonesciat/TensorScript/wiki/Exact#det) · Exact
 - [det](https://github.com/nemonesciat/TensorScript/wiki/Frames#det) · Frames
 - [diagram](https://github.com/nemonesciat/TensorScript/wiki/Commands#diagram) · Commands
+- [diagram-proof](https://github.com/nemonesciat/TensorScript/wiki/Commands#diagram-proof) · Commands
 - [dim](https://github.com/nemonesciat/TensorScript/wiki/Exact#dim) · Exact
 - [discover](https://github.com/nemonesciat/TensorScript/wiki/Commands#discover) · Commands
 - [discover](https://github.com/nemonesciat/TensorScript/wiki/Discovery) · Discovery
