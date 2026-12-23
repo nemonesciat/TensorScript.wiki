@@ -1,5 +1,7 @@
 # TensorScript · A working mathematical reference
 
+[Theories, axioms and proof dependencies](https://github.com/nemonesciat/TensorScript/wiki/Axioms)
+
 [Diagrammatic proof laboratory](https://github.com/nemonesciat/TensorScript/wiki/Diagram-Proof)
 
 [Diagram translator and equivalence](https://github.com/nemonesciat/TensorScript/wiki/Diagram-Translator)

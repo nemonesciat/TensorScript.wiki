@@ -249,6 +249,10 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [tensor](https://github.com/nemonesciat/TensorScript/wiki/Frames#tensor) · Frames
 - [theorem](https://github.com/nemonesciat/TensorScript/wiki/Commands#theorem) · Commands
 - [theorem-lean](https://github.com/nemonesciat/TensorScript/wiki/Commands#theorem-lean) · Commands
+- [theory](https://github.com/nemonesciat/TensorScript/wiki/Commands#theory) · Commands
+- [theory-deps](https://github.com/nemonesciat/TensorScript/wiki/Commands#theory-deps) · Commands
+- [theory-impact](https://github.com/nemonesciat/TensorScript/wiki/Commands#theory-impact) · Commands
+- [theory-lean](https://github.com/nemonesciat/TensorScript/wiki/Commands#theory-lean) · Commands
 - [topology](https://github.com/nemonesciat/TensorScript/wiki/Commands#topology) · Commands
 - [torsionFree](https://github.com/nemonesciat/TensorScript/wiki/Definitions#torsionfree) · Definitions
 - [trace](https://github.com/nemonesciat/TensorScript/wiki/Exact#trace) · Exact
