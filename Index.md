@@ -195,6 +195,7 @@ Choose the section matching your source. Names are case-sensitive. Some entries 
 - [prove](https://github.com/nemonesciat/TensorScript/wiki/Definitions#prove) · Definitions
 - [pull](https://github.com/nemonesciat/TensorScript/wiki/Exact#pull) · Exact
 - [pullback](https://github.com/nemonesciat/TensorScript/wiki/Frames#pullback) · Frames
+- [qed](https://github.com/nemonesciat/TensorScript/wiki/Commands#qed) · Commands
 - [raise](https://github.com/nemonesciat/TensorScript/wiki/Frames#raise) · Frames
 - [raiseLab](https://github.com/nemonesciat/TensorScript/wiki/Live-Labs) · Live-Labs
 - [rank](https://github.com/nemonesciat/TensorScript/wiki/Exact#rank) · Exact

@@ -1,5 +1,7 @@
 # TensorScript · A working mathematical reference
 
+[Feynman diagrams and QED](https://github.com/nemonesciat/TensorScript/wiki/Feynman)
+
 [Theories, axioms and proof dependencies](https://github.com/nemonesciat/TensorScript/wiki/Axioms)
 
 [Diagrammatic proof laboratory](https://github.com/nemonesciat/TensorScript/wiki/Diagram-Proof)
